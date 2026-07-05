@@ -1,0 +1,18 @@
+{
+  "general": {
+    "minimum_confidence": 0.55,
+    "default": "review",
+    "rules": [
+      {"kinds": ["modified"], "labels": ["*"], "relevance": "cosmetic", "description": "An appearance difference merits visual review."},
+      {"kinds": ["added", "removed", "relocated"], "labels": ["*"], "relevance": "operational", "description": "The visible inventory or layout changed."}
+    ]
+  },
+  "operations": {
+    "minimum_confidence": 0.65,
+    "default": "review",
+    "rules": [
+      {"kinds": ["added", "removed", "relocated"], "labels": ["truck", "car", "forklift", "backpack", "chair", "suitcase", "rectangle"], "relevance": "operational", "description": "This class is tracked in the example operations inventory."},
+      {"kinds": ["modified"], "labels": ["*"], "relevance": "cosmetic", "description": "An appearance difference alone has low operational priority in this policy."}
+    ]
+  }
+}

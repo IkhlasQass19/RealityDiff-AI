@@ -1,0 +1,4 @@
+# Local CPU/GPU generative VLM; install torch/torchvision for your platform.
+torch>=2.6,<3
+torchvision>=0.21,<1
+transformers==4.55.4
