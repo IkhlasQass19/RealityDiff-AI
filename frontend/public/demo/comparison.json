@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "engine_version": "1.0.0",
+  "profile": "demo",
+  "domain": "general",
+  "analysis_status": "compared",
+  "image_quality": {
+    "reliable": true,
+    "laplacian_energy": [
+      1238.68,
+      576.39
+    ],
+    "clipped_fraction": [
+      0.0,
+      0.0
+    ]
+  },
+  "width": 384,
+  "height": 256,
+  "alignment": {
+    "method": "ORB + RANSAC",
+    "homography_direction": "after_to_before",
+    "homography": [
+      [
+        0.9999627760522929,
+        3.879475437694643e-07,
+        0.0018393161482965726
+      ],
+      [
+        -3.627578085084317e-05,
+        0.9999674752983814,
+        0.009657838350593967
+      ],
+      [
+        -1.1519896010047665e-07,
+        1.3359882332508315e-08,
+        1.0
+      ]
+    ],
+    "reliable": true,
+    "matches": 721,
+    "inliers": 718,
+    "inlier_ratio": 0.9958391123439667,
+    "feature_coverage": 0.7906163184757503,
+    "overlap": 0.9870198567708334,
+    "median_error_px": 0.002539014292749148,
+    "max_corner_shift_px": 0.00983142540528016,
+    "perspective_denominator_range": 4.752797171325707e-05,
+    "reason": "accepted"
+  },
+  "input_dimensions": {
+    "before": [
+      384,
+      256
+    ],
+    "after": [
+      384,
+      256
+    ]
+  },
+  "detections": {
+    "before": [
+      {
+        "id": "B01",
+        "label": "circle",
+        "box": [
+          79,
+          72,
+          123,
+          116
+        ],
+        "confidence": 0.9934,
+        "mask_quality": 1.0,
+        "mask_pixels": 1516,
+        "mask": {
+          "asset": "before_mask_B01",
+          "origin": [
+            79,
+            72
+          ]
+        }
+      },
+      {
+        "id": "B02",
+        "label": "rectangle",
+        "box": [
+          198,
+          83,
+          259,
+          123
+        ],
+        "confidence": 1.0,
+        "mask_quality": 1.0,
+        "mask_pixels": 2440,
+        "mask": {
+          "asset": "before_mask_B02",
+          "origin": [
+            198,
+            83
+          ]
+        }
+      },
+      {
+        "id": "B03",
+        "label": "triangle",
+        "box": [
+          137,
+          162,
+          189,
+          209
+        ],
+        "confidence": 0.9704,
+        "mask_quality": 1.0,
+        "mask_pixels": 1245,
+        "mask": {
+          "asset": "before_mask_B03",
+          "origin": [
+            137,
+            162
+          ]
+        }
+      }
+    ],
+    "after": [
+      {
+        "id": "A01",
+        "label": "rectangle",
+        "box": [
+          198,
+          83,
+          259,
+          123
+        ],
+        "confidence": 1.0,
+        "mask_quality": 1.0,
+        "mask_pixels": 2440,
+        "mask": {
+          "asset": "after_mask_A01",
+          "origin": [
+            198,
+            83
+          ]
+        }
+      },
+      {
+        "id": "A02",
+        "label": "circle",
+        "box": [
+          92,
+          141,
+          136,
+          185
+        ],
+        "confidence": 0.9934,
+        "mask_quality": 1.0,
+        "mask_pixels": 1516,
+        "mask": {
+          "asset": "after_mask_A02",
+          "origin": [
+            92,
+            141
+          ]
+        }
+      },
+      {
+        "id": "A03",
+        "label": "circle",
+        "box": [
+          288,
+          155,
+          332,
+          199
+        ],
+        "confidence": 0.9934,
+        "mask_quality": 1.0,
+        "mask_pixels": 1516,
+        "mask": {
+          "asset": "after_mask_A03",
+          "origin": [
+            288,
+            155
+          ]
+        }
+      }
+    ]
+  },
+  "matches": [
+    {
+      "kind": "relocated",
+      "before": 0,
+      "after": 1,
+      "confidence": 0.856,
+      "reason": "Registered centres differ by 70.2 px. Same-class crop similarity is 1.00.",
+      "changed_pixel_fraction": 1.0
+    },
+    {
+      "kind": "unchanged",
+      "before": 1,
+      "after": 0,
+      "confidence": 1.0,
+      "reason": "Class, location and appearance agree within tolerance."
+    },
+    {
+      "kind": "removed",
+      "before": 2,
+      "after": null,
+      "confidence": 0.97,
+      "reason": "No supported corresponding detection in the later common view.",
+      "changed_pixel_fraction": 1.0
+    },
+    {
+      "kind": "added",
+      "before": null,
+      "after": 2,
+      "confidence": 0.993,
+      "reason": "No supported corresponding detection in the earlier common view.",
+      "changed_pixel_fraction": 1.0
+    }
+  ],
+  "changes": [
+    {
+      "kind": "relocated",
+      "before": 0,
+      "after": 1,
+      "confidence": 0.856,
+      "reason": "Registered centres differ by 70.2 px. Same-class crop similarity is 1.00.",
+      "changed_pixel_fraction": 1.0,
+      "id": "C01",
+      "label": "circle",
+      "relevance": "operational",
+      "rule_reason": "The visible inventory or layout changed.",
+      "before_box": [
+        79,
+        72,
+        123,
+        116
+      ],
+      "after_box": [
+        92,
+        141,
+        136,
+        185
+      ],
+      "before_id": "B01",
+      "after_id": "A02"
+    },
+    {
+      "kind": "removed",
+      "before": 2,
+      "after": null,
+      "confidence": 0.97,
+      "reason": "No supported corresponding detection in the later common view.",
+      "changed_pixel_fraction": 1.0,
+      "id": "C02",
+      "label": "triangle",
+      "relevance": "operational",
+      "rule_reason": "The visible inventory or layout changed.",
+      "before_box": [
+        137,
+        162,
+        189,
+        209
+      ],
+      "after_box": null,
+      "before_id": "B03",
+      "after_id": null
+    },
+    {
+      "kind": "added",
+      "before": null,
+      "after": 2,
+      "confidence": 0.993,
+      "reason": "No supported corresponding detection in the earlier common view.",
+      "changed_pixel_fraction": 1.0,
+      "id": "C03",
+      "label": "circle",
+      "relevance": "operational",
+      "rule_reason": "The visible inventory or layout changed.",
+      "before_box": null,
+      "after_box": [
+        288,
+        155,
+        332,
+        199
+      ],
+      "before_id": null,
+      "after_id": "A03"
+    }
+  ],
+  "warnings": [
+    "The CPU marker profile recognizes isolated colored circles, triangles, and rectangles."
+  ],
+  "pixels": {
+    "raw_fraction": 0.094757080078125,
+    "corrected_fraction": 0.059704415220348764
+  },
+  "alerts": [
+    "C01",
+    "C02",
+    "C03"
+  ],
+  "models": {},
+  "summary": "The circle matched across the views and appears relocated [C01]. The triangle was detected only in the earlier view and is classified as removed [C02]. The circle was detected only in the later view and is classified as added [C03].",
+  "explanation_mode": "template",
+  "id": "demo",
+  "environment": "Calibration bay",
+  "created_at": "2026-12-01T13:44:23.776963+00:00",
+  "benchmark_case": "panel-mixed-17",
+  "assets": {
+    "before": "/demo/before.png",
+    "after": "/demo/after.png",
+    "before_mask_B01": "/demo/before_mask_B01.png",
+    "before_mask_B02": "/demo/before_mask_B02.png",
+    "before_mask_B03": "/demo/before_mask_B03.png",
+    "after_mask_A01": "/demo/after_mask_A01.png",
+    "after_mask_A02": "/demo/after_mask_A02.png",
+    "after_mask_A03": "/demo/after_mask_A03.png",
+    "change_mask": "/demo/change_mask.png",
+    "before_overlay": "/demo/before_overlay.png",
+    "after_overlay": "/demo/after_overlay.png"
+  }
+}
