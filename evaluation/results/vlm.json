@@ -1,0 +1,765 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "revision": "d039ab0d4b9311b617e8ffec1d06c8464364aeb3",
+  "checkpoint_sha256": "74dea5904032e5ae99a2e0eef5179e6ac0f1dedc3ab0c7c2a5d4d387c843203e",
+  "device": "cpu",
+  "versions": {
+    "torch": "2.8.0+cpu",
+    "transformers": "4.55.4"
+  },
+  "ledger_sha256": {
+    "markers": "2be7dca579579ce67d0bb4163f22aa34f3dbda224a9532a515c5a5df6028c64f",
+    "coco": "e31fbafab653eab410b4f40930ffc62aaf313320306fcdd38a7ce1fb0c36dfc0"
+  },
+  "rule_sha256": "8c635611f8e853e8d24a6ba7c97eb2ba30ce26eb8a8f7c4e473f297f6c439615",
+  "selection": "panel seed 17, 6 predefined conditions; added and removed edits for both bundled COCO photos",
+  "pairs": 10,
+  "elapsed_seconds": 87.46,
+  "summary_modes": {
+    "template": 1,
+    "local-vision-language-plan": 9
+  },
+  "qa_modes": {
+    "template": 1,
+    "local-vision-language-plan": 9
+  },
+  "ground_truth_events": 11,
+  "targeted_qa": [
+    {
+      "case": "panel-mixed-17",
+      "question": "Where is C01?",
+      "expected_ids": [
+        "C01"
+      ],
+      "reply": {
+        "answer": "The circle matched across the views and appears relocated, with aligned pixel bounds before (79, 72, 123, 116) and after (92, 141, 136, 185) [C01].",
+        "evidence_ids": [
+          "C01"
+        ],
+        "explanation_mode": "template-fallback"
+      },
+      "selected_expected_records": true
+    },
+    {
+      "case": "panel-mixed-17",
+      "question": "What is the confidence of C02?",
+      "expected_ids": [
+        "C02"
+      ],
+      "reply": {
+        "answer": "The triangle was detected only in the earlier view and is classified as removed, with a comparison confidence score of 97% [C02].",
+        "evidence_ids": [
+          "C02"
+        ],
+        "explanation_mode": "template-fallback"
+      },
+      "selected_expected_records": true
+    },
+    {
+      "case": "panel-mixed-17",
+      "question": "Who removed the triangle?",
+      "expected_ids": [],
+      "reply": {
+        "answer": "These captures record appearances at two times. The evidence does not establish a cause, an actor, or the time of the event.",
+        "evidence_ids": [],
+        "explanation_mode": "template"
+      },
+      "selected_expected_records": true
+    }
+  ],
+  "cases": [
+    {
+      "case": "panel-lighting-17",
+      "perception": "markers",
+      "ground_truth_events": [],
+      "observations": [],
+      "summary": "The comparison found no object-level change in the aligned inspection area.",
+      "summary_mode": "template",
+      "summary_grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The comparison found no object-level change in the aligned inspection area.",
+        "evidence_ids": [],
+        "explanation_mode": "template"
+      },
+      "qa_grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      }
+    },
+    {
+      "case": "panel-added-17",
+      "perception": "markers",
+      "ground_truth_events": [
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "added",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ],
+          "confidence": 0.993,
+          "relevance": "operational"
+        }
+      ],
+      "summary": "The circle was detected only in the later view and is classified as added, rated operational by the active relevance rules [C01].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The circle was detected only in the later view and is classified as added, rated operational by the active relevance rules [C01].",
+        "evidence_ids": [
+          "C01"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      }
+    },
+    {
+      "case": "panel-removed-17",
+      "perception": "markers",
+      "ground_truth_events": [
+        {
+          "kind": "removed",
+          "identity": "C",
+          "label": "triangle",
+          "before_box": [
+            137,
+            162,
+            189,
+            209
+          ],
+          "after_box": null
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "triangle",
+          "before_box": [
+            137,
+            162,
+            189,
+            209
+          ],
+          "after_box": null,
+          "confidence": 0.97,
+          "relevance": "operational"
+        }
+      ],
+      "summary": "The triangle was detected only in the earlier view and is classified as removed, rated operational by the active relevance rules [C01].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The triangle was detected only in the earlier view and is classified as removed, rated operational by the active relevance rules [C01].",
+        "evidence_ids": [
+          "C01"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      }
+    },
+    {
+      "case": "panel-relocated-17",
+      "perception": "markers",
+      "ground_truth_events": [
+        {
+          "kind": "relocated",
+          "identity": "A",
+          "label": "circle",
+          "before_box": [
+            79,
+            72,
+            123,
+            116
+          ],
+          "after_box": [
+            161,
+            77,
+            198,
+            121
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "relocated",
+          "label": "circle",
+          "before_box": [
+            79,
+            72,
+            123,
+            116
+          ],
+          "after_box": [
+            161,
+            77,
+            198,
+            121
+          ],
+          "confidence": 0.76,
+          "relevance": "operational"
+        }
+      ],
+      "summary": "The circle matched across the views and appears relocated, rated operational by the active relevance rules [C01].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The circle matched across the views and appears relocated, rated operational by the active relevance rules [C01].",
+        "evidence_ids": [
+          "C01"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      }
+    },
+    {
+      "case": "panel-modified-17",
+      "perception": "markers",
+      "ground_truth_events": [
+        {
+          "kind": "modified",
+          "identity": "B",
+          "label": "rectangle",
+          "before_box": [
+            198,
+            83,
+            259,
+            123
+          ],
+          "after_box": [
+            198,
+            83,
+            259,
+            123
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "modified",
+          "label": "rectangle",
+          "before_box": [
+            198,
+            83,
+            259,
+            123
+          ],
+          "after_box": [
+            198,
+            83,
+            259,
+            123
+          ],
+          "confidence": 0.935,
+          "relevance": "cosmetic"
+        }
+      ],
+      "summary": "The rectangle matched across the views and appears potentially modified, rated cosmetic by the active relevance rules [C01].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The rectangle matched across the views and appears potentially modified, rated cosmetic by the active relevance rules [C01].",
+        "evidence_ids": [
+          "C01"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      }
+    },
+    {
+      "case": "panel-mixed-17",
+      "perception": "markers",
+      "ground_truth_events": [
+        {
+          "kind": "relocated",
+          "identity": "A",
+          "label": "circle",
+          "before_box": [
+            79,
+            72,
+            123,
+            116
+          ],
+          "after_box": [
+            92,
+            141,
+            136,
+            185
+          ]
+        },
+        {
+          "kind": "removed",
+          "identity": "C",
+          "label": "triangle",
+          "before_box": [
+            137,
+            162,
+            189,
+            209
+          ],
+          "after_box": null
+        },
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "relocated",
+          "label": "circle",
+          "before_box": [
+            79,
+            72,
+            123,
+            116
+          ],
+          "after_box": [
+            92,
+            141,
+            136,
+            185
+          ],
+          "confidence": 0.856,
+          "relevance": "operational"
+        },
+        {
+          "id": "C02",
+          "kind": "removed",
+          "label": "triangle",
+          "before_box": [
+            137,
+            162,
+            189,
+            209
+          ],
+          "after_box": null,
+          "confidence": 0.97,
+          "relevance": "operational"
+        },
+        {
+          "id": "C03",
+          "kind": "added",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ],
+          "confidence": 0.993,
+          "relevance": "operational"
+        }
+      ],
+      "summary": "The circle matched across the views and appears relocated, rated operational by the active relevance rules [C01]. The triangle was detected only in the earlier view and is classified as removed, rated operational by the active relevance rules [C02]. The circle was detected only in the later view and is classified as added, rated operational by the active relevance rules [C03].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The circle matched across the views and appears relocated, rated operational by the active relevance rules [C01]. The triangle was detected only in the earlier view and is classified as removed, rated operational by the active relevance rules [C02]. The circle was detected only in the later view and is classified as added, rated operational by the active relevance rules [C03].",
+        "evidence_ids": [
+          "C01",
+          "C02",
+          "C03"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3
+      }
+    },
+    {
+      "case": "coco-15272-removed",
+      "perception": "coco",
+      "ground_truth_events": [
+        {
+          "kind": "removed",
+          "identity": "407642",
+          "label": "traffic light",
+          "before_box": [
+            41.95,
+            38.91,
+            276.42,
+            136.78
+          ],
+          "after_box": null
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "bowl",
+          "before_box": [
+            200,
+            48,
+            278,
+            137
+          ],
+          "after_box": null,
+          "confidence": 0.422,
+          "relevance": "review"
+        }
+      ],
+      "summary": "The bowl was detected only in the earlier view and is classified as removed, with aligned pixel bounds before (200, 48, 278, 137) [C01].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 1,
+        "visually_correct": 0,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The bowl was detected only in the earlier view and is classified as removed, with aligned pixel bounds before (200, 48, 278, 137) [C01].",
+        "evidence_ids": [
+          "C01"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 1,
+        "visually_correct": 0,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      }
+    },
+    {
+      "case": "coco-15272-added",
+      "perception": "coco",
+      "ground_truth_events": [
+        {
+          "kind": "added",
+          "identity": "407642",
+          "label": "traffic light",
+          "before_box": null,
+          "after_box": [
+            41.95,
+            38.91,
+            276.42,
+            136.78
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "added",
+          "label": "bowl",
+          "before_box": null,
+          "after_box": [
+            201,
+            48,
+            278,
+            137
+          ],
+          "confidence": 0.458,
+          "relevance": "review"
+        },
+        {
+          "id": "C02",
+          "kind": "added",
+          "label": "bowl",
+          "before_box": null,
+          "after_box": [
+            126,
+            43,
+            202,
+            130
+          ],
+          "confidence": 0.355,
+          "relevance": "review"
+        }
+      ],
+      "summary": "The bowl was detected only in the later view and is classified as added, with aligned pixel bounds after (201, 48, 278, 137) [C01]. The bowl was detected only in the later view and is classified as added, with aligned pixel bounds after (126, 43, 202, 130) [C02].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 2,
+        "visually_correct": 0,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The bowl was detected only in the later view and is classified as added, with aligned pixel bounds after (201, 48, 278, 137) [C01]. The bowl was detected only in the later view and is classified as added, with aligned pixel bounds after (126, 43, 202, 130) [C02].",
+        "evidence_ids": [
+          "C01",
+          "C02"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 2,
+        "visually_correct": 0,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      }
+    },
+    {
+      "case": "coco-15746-removed",
+      "perception": "coco",
+      "ground_truth_events": [
+        {
+          "kind": "removed",
+          "identity": "417096",
+          "label": "fire hydrant",
+          "before_box": [
+            71.5,
+            197.7,
+            350.08,
+            575.37
+          ],
+          "after_box": null
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "fire hydrant",
+          "before_box": [
+            70,
+            194,
+            350,
+            584
+          ],
+          "after_box": null,
+          "confidence": 0.938,
+          "relevance": "operational"
+        },
+        {
+          "id": "C02",
+          "kind": "added",
+          "label": "umbrella",
+          "before_box": null,
+          "after_box": [
+            177,
+            491,
+            250,
+            578
+          ],
+          "confidence": 0.473,
+          "relevance": "review"
+        }
+      ],
+      "summary": "The fire hydrant was detected only in the earlier view and is classified as removed, with aligned pixel bounds before (70, 194, 350, 584) [C01]. The umbrella was detected only in the later view and is classified as added, with aligned pixel bounds after (177, 491, 250, 578) [C02].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 2,
+        "visually_correct": 1,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The fire hydrant was detected only in the earlier view and is classified as removed, with aligned pixel bounds before (70, 194, 350, 584) [C01]. The umbrella was detected only in the later view and is classified as added, with aligned pixel bounds after (177, 491, 250, 578) [C02].",
+        "evidence_ids": [
+          "C01",
+          "C02"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 2,
+        "visually_correct": 1,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      }
+    },
+    {
+      "case": "coco-15746-added",
+      "perception": "coco",
+      "ground_truth_events": [
+        {
+          "kind": "added",
+          "identity": "417096",
+          "label": "fire hydrant",
+          "before_box": null,
+          "after_box": [
+            71.5,
+            197.7,
+            350.08,
+            575.37
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "umbrella",
+          "before_box": [
+            177,
+            491,
+            251,
+            578
+          ],
+          "after_box": null,
+          "confidence": 0.454,
+          "relevance": "review"
+        },
+        {
+          "id": "C02",
+          "kind": "added",
+          "label": "fire hydrant",
+          "before_box": null,
+          "after_box": [
+            70,
+            195,
+            350,
+            584
+          ],
+          "confidence": 0.938,
+          "relevance": "operational"
+        }
+      ],
+      "summary": "The umbrella was detected only in the earlier view and is classified as removed, with aligned pixel bounds before (177, 491, 251, 578) [C01]. The fire hydrant was detected only in the later view and is classified as added, with aligned pixel bounds after (70, 195, 350, 584) [C02].",
+      "summary_mode": "local-vision-language-plan",
+      "summary_grounding": {
+        "supported": 2,
+        "visually_correct": 1,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      },
+      "question": "Which objects changed?",
+      "reply": {
+        "answer": "The umbrella was detected only in the earlier view and is classified as removed, with aligned pixel bounds before (177, 491, 251, 578) [C01]. The fire hydrant was detected only in the later view and is classified as added, with aligned pixel bounds after (70, 195, 350, 584) [C02].",
+        "evidence_ids": [
+          "C01",
+          "C02"
+        ],
+        "explanation_mode": "local-vision-language-plan"
+      },
+      "qa_grounding": {
+        "supported": 2,
+        "visually_correct": 1,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      }
+    }
+  ],
+  "summary_grounding": {
+    "supported": 14,
+    "visually_correct": 9,
+    "assertions": 14,
+    "evidence_records": 14,
+    "cited_records": 14
+  },
+  "qa_grounding": {
+    "supported": 14,
+    "visually_correct": 9,
+    "assertions": 14,
+    "evidence_records": 14,
+    "cited_records": 14
+  }
+}

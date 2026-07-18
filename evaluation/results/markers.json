@@ -1,0 +1,4202 @@
+{
+  "provenance": {
+    "suite": "markers",
+    "profile": "demo",
+    "domain": "general",
+    "python": "3.12.14",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "configuration": {
+      "RD_DETECTION_THRESHOLD": ".35",
+      "RD_MAX_DETECTIONS": "64",
+      "RD_DEVICE": "cpu",
+      "RD_MAX_SIDE": "1280",
+      "RD_CLIP_MODEL": "ViT-B-32",
+      "RD_SAM_TYPE": "vit_b"
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "scipy": "1.17.0",
+      "opencv-python": "4.13.0.92",
+      "torch": "2.8.0+cpu",
+      "ultralytics": "8.4.224",
+      "open-clip-torch": "3.3.0",
+      "segment-anything": "1.0"
+    },
+    "weights": {},
+    "rule_sha256": "8c635611f8e853e8d24a6ba7c97eb2ba30ce26eb8a8f7c4e473f297f6c439615",
+    "source_sha256": {
+      "realitydiff/__init__.py": "335e49e1e550cc4336dc805a93307933b37de9a1667cd1c1399bfff2e500b0af",
+      "realitydiff/api.py": "37476e3a45260da2439af60e86b6653100ba2193bcb70fca353f38344162e3da",
+      "realitydiff/engine.py": "4f4c0d83a99fd91bf504c2aadfbd11ebe1418e008f796619e87caca9abfcb015",
+      "realitydiff/ingest.py": "9d9da5874e57333c160cf0e0a0dbd43d4a2bc78e5ed9be509a342bae48ffd989",
+      "realitydiff/local_vlm.py": "e023b3e7905795adede0cb49450e3fce581200c61a266da4d12cbc8e94f5c411",
+      "realitydiff/reasoning.py": "22143c6f9bf9d20a3e8d7e784fbdffd164a2ba209286370592f6d000e49d9f5c",
+      "realitydiff/rules.py": "5ac5a5631be45970eb614fd9994b18d20521d437c21da8672e6611ff3d448f30",
+      "realitydiff/search.py": "b4284c55c338a50e299d52db07352d80bfd0409288608da796c4c39448d7920e",
+      "realitydiff/storage.py": "e19cc975942286f49847ea2f3c7402d217b08f6da318a5a686a796c2eb7b2f7c",
+      "realitydiff/vision/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "realitydiff/vision/matching.py": "99eca718778d7181dd05c1c7b224640746c540480e480a4eb56f4afb44387f32",
+      "realitydiff/vision/perception.py": "3a61354bf93ffa68a511ee633866c5d351b85801d02d88ca93ae05941aeda796",
+      "realitydiff/vision/registration.py": "ec5a55804167c3f931468ab6e9881caff16e392611460b0e34925291c54f000a",
+      "realitydiff/web.py": "589bf8c61313ebe9bd612ea2de83dfedee5b5ea5d723eadb8e7759a1ce2f9a2a",
+      "evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evaluation/coco.py": "bc3a1410e39e20f33847a4e54481e4161db1f3f6e1229cf95b0e0863cf73239d",
+      "evaluation/dataset.py": "0f5343606f92c344f58f5bd36e329368fcaeafbd8fa9d62148dea92a5deda61a",
+      "evaluation/metrics.py": "3863aba0c6922a2913074e0e4ae1daa747e269ecd669ffa6ae2a8f9e83191310",
+      "evaluation/runner.py": "a1477b14cd33ab113f98972172319e5a40443043d605bb2d39f5cb3447e5de4a",
+      "evaluation/vlm.py": "4a448e94c41b8ac179a0fe5b0afdbd29ce440ec500189da79923b330ce6c90be",
+      "realitydiff/config/rules.json": "8c635611f8e853e8d24a6ba7c97eb2ba30ce26eb8a8f7c4e473f297f6c439615"
+    },
+    "started_utc": "2026-12-01T13:40:49.405694+00:00",
+    "inference_and_scoring_seconds": 4.36,
+    "explanation_modes": {
+      "template": 38,
+      "alignment-abstention": 1
+    }
+  },
+  "cases": [
+    {
+      "id": "panel-unchanged-17",
+      "source": "panel",
+      "scenario": "unchanged",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.0,
+      "binary_truth": false,
+      "pixel_positive": false,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf"
+    },
+    {
+      "id": "panel-lighting-17",
+      "source": "panel",
+      "scenario": "lighting",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.06401570638020833,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "5093d2b935e90dcf16bbb5c5beff9c9f379eebd1eb1c64391c773943c8e4b0d3"
+    },
+    {
+      "id": "panel-shadow-17",
+      "source": "panel",
+      "scenario": "shadow",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.5937296549479166,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "fdf2d2bf1445fcd750c70efb6266e5855cdc821bf5b738e4c56a4ff1c0e9c605"
+    },
+    {
+      "id": "panel-viewpoint-17",
+      "source": "panel",
+      "scenario": "viewpoint",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.08461507161458333,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.860399751503799,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "7ae9b639b5423ddf57169bb20a918f1a086fe795b4e129cd21fa22e17fec9111"
+    },
+    {
+      "id": "panel-jpeg_blur-17",
+      "source": "panel",
+      "scenario": "jpeg_blur",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.02471923828125,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.460466966500988,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "f85a3665d39b24933905808f85e55d2045eccdc4883b6cb89f7f49f5e1b412c7"
+    },
+    {
+      "id": "panel-added-17",
+      "source": "panel",
+      "scenario": "added",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.015421549479166666,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 7.0,
+        "matched": 7,
+        "truth": 7
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "added",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ],
+          "confidence": 0.993
+        }
+      ],
+      "explanation": "The circle was detected only in the later view and is classified as added [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "4952c3386bd307c0e3c9b8d25debfe7932471313c22e94b09ff90ee93fc9b17e"
+    },
+    {
+      "id": "panel-removed-17",
+      "source": "panel",
+      "scenario": "removed",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.012664794921875,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.0,
+        "matched": 5,
+        "truth": 5
+      },
+      "matching": {
+        "correct": 2,
+        "truth": 2,
+        "proposed": 2
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "removed",
+          "identity": "C",
+          "label": "triangle",
+          "before_box": [
+            137,
+            162,
+            189,
+            209
+          ],
+          "after_box": null
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "triangle",
+          "before_box": [
+            137,
+            162,
+            189,
+            209
+          ],
+          "after_box": null,
+          "confidence": 0.97
+        }
+      ],
+      "explanation": "The triangle was detected only in the earlier view and is classified as removed [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "f5cb168f82fd9d6ab59dcdffbb72fc6a47742e2dc1a3b1ce9cb305678259db5d"
+    },
+    {
+      "id": "panel-relocated-17",
+      "source": "panel",
+      "scenario": "relocated",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.029276529947916668,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "relocated",
+          "identity": "A",
+          "label": "circle",
+          "before_box": [
+            79,
+            72,
+            123,
+            116
+          ],
+          "after_box": [
+            161,
+            77,
+            198,
+            121
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "relocated",
+          "label": "circle",
+          "before_box": [
+            79,
+            72,
+            123,
+            116
+          ],
+          "after_box": [
+            161,
+            77,
+            198,
+            121
+          ],
+          "confidence": 0.76
+        }
+      ],
+      "explanation": "The circle matched across the views and appears relocated [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "409d8da28b8c4b2dce8f66f3f7ff26a55e4a1aeac03cef670a2a6f38e48bd91c"
+    },
+    {
+      "id": "panel-modified-17",
+      "source": "panel",
+      "scenario": "modified",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.024820963541666668,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "modified",
+          "identity": "B",
+          "label": "rectangle",
+          "before_box": [
+            198,
+            83,
+            259,
+            123
+          ],
+          "after_box": [
+            198,
+            83,
+            259,
+            123
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "modified",
+          "label": "rectangle",
+          "before_box": [
+            198,
+            83,
+            259,
+            123
+          ],
+          "after_box": [
+            198,
+            83,
+            259,
+            123
+          ],
+          "confidence": 0.935
+        }
+      ],
+      "explanation": "The rectangle matched across the views and appears potentially modified [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "cdeaa5ddbb851f8f36332f3b49cd4b357021064fe5ac17c410017f351eb2fb6d"
+    },
+    {
+      "id": "panel-mixed-17",
+      "source": "panel",
+      "scenario": "mixed",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.094757080078125,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 2,
+        "truth": 2,
+        "proposed": 2
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3
+      },
+      "truth": [
+        {
+          "kind": "relocated",
+          "identity": "A",
+          "label": "circle",
+          "before_box": [
+            79,
+            72,
+            123,
+            116
+          ],
+          "after_box": [
+            92,
+            141,
+            136,
+            185
+          ]
+        },
+        {
+          "kind": "removed",
+          "identity": "C",
+          "label": "triangle",
+          "before_box": [
+            137,
+            162,
+            189,
+            209
+          ],
+          "after_box": null
+        },
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "relocated",
+          "label": "circle",
+          "before_box": [
+            79,
+            72,
+            123,
+            116
+          ],
+          "after_box": [
+            92,
+            141,
+            136,
+            185
+          ],
+          "confidence": 0.856
+        },
+        {
+          "id": "C02",
+          "kind": "removed",
+          "label": "triangle",
+          "before_box": [
+            137,
+            162,
+            189,
+            209
+          ],
+          "after_box": null,
+          "confidence": 0.97
+        },
+        {
+          "id": "C03",
+          "kind": "added",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ],
+          "confidence": 0.993
+        }
+      ],
+      "explanation": "The circle matched across the views and appears relocated [C01]. The triangle was detected only in the earlier view and is classified as removed [C02]. The circle was detected only in the later view and is classified as added [C03].",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "9564982264894166f196567a11b830699672ce7451aac54fca7995439497a554"
+    },
+    {
+      "id": "panel-faint_addition-17",
+      "source": "panel",
+      "scenario": "faint_addition",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.015360514322916666,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 1
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 7
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ]
+        }
+      ],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "20856bef05973127be5d7696eef682bc200fca9f6c8ca03b79cdf0bb717ab2bf",
+      "after_sha256": "3b4c9b7cc63abee855b3a5685b62cc2f5001a5f3f1e946fc60b62cdaa7e75668"
+    },
+    {
+      "id": "temple-unchanged-29",
+      "source": "temple",
+      "scenario": "unchanged",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.0,
+      "binary_truth": false,
+      "pixel_positive": false,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28"
+    },
+    {
+      "id": "temple-lighting-29",
+      "source": "temple",
+      "scenario": "lighting",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.562255859375,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "cf4cb5af71d3cda65065216b49905e2cffcee3852063200529373f7fc804d2de"
+    },
+    {
+      "id": "temple-shadow-29",
+      "source": "temple",
+      "scenario": "shadow",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.51483154296875,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "62bdb73e349f06861b5519005d0db18ed88934097657c3a9bba060469ecd43b8"
+    },
+    {
+      "id": "temple-viewpoint-29",
+      "source": "temple",
+      "scenario": "viewpoint",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.2876383463541667,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.910261948804782,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "11e15497ae4f49fcb77cf587937bb61de97cfb2117367ae96e20eacaac061cfa"
+    },
+    {
+      "id": "temple-jpeg_blur-29",
+      "source": "temple",
+      "scenario": "jpeg_blur",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.11475626627604167,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.614722115025235,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "b7460ecb3b2d73fdabf3ffb02e77b703707eb9e5b84ad7ffb73f94c62dc51607"
+    },
+    {
+      "id": "temple-added-29",
+      "source": "temple",
+      "scenario": "added",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.015421549479166666,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 7.0,
+        "matched": 7,
+        "truth": 7
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            291,
+            145,
+            335,
+            189
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "added",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            291,
+            145,
+            335,
+            189
+          ],
+          "confidence": 0.993
+        }
+      ],
+      "explanation": "The circle was detected only in the later view and is classified as added [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "d00b22cafc2f76ec0970d751a07d562daf4a74257f8dc894fd7d3a9409e99ef0"
+    },
+    {
+      "id": "temple-removed-29",
+      "source": "temple",
+      "scenario": "removed",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.012664794921875,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.0,
+        "matched": 5,
+        "truth": 5
+      },
+      "matching": {
+        "correct": 2,
+        "truth": 2,
+        "proposed": 2
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "removed",
+          "identity": "C",
+          "label": "triangle",
+          "before_box": [
+            140,
+            152,
+            192,
+            199
+          ],
+          "after_box": null
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "triangle",
+          "before_box": [
+            140,
+            152,
+            192,
+            199
+          ],
+          "after_box": null,
+          "confidence": 0.97
+        }
+      ],
+      "explanation": "The triangle was detected only in the earlier view and is classified as removed [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "617d042973959e036c6eacb37054b0851e9d29e9bfd113c8072fe3d3235469e4"
+    },
+    {
+      "id": "temple-relocated-29",
+      "source": "temple",
+      "scenario": "relocated",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.029276529947916668,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "relocated",
+          "identity": "A",
+          "label": "circle",
+          "before_box": [
+            82,
+            62,
+            126,
+            106
+          ],
+          "after_box": [
+            164,
+            67,
+            201,
+            111
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "relocated",
+          "label": "circle",
+          "before_box": [
+            82,
+            62,
+            126,
+            106
+          ],
+          "after_box": [
+            164,
+            67,
+            201,
+            111
+          ],
+          "confidence": 0.76
+        }
+      ],
+      "explanation": "The circle matched across the views and appears relocated [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "9f4b93ed3f55417656e580bd5af1cbab3477384e6e95aac7873c0590a80e29a9"
+    },
+    {
+      "id": "temple-modified-29",
+      "source": "temple",
+      "scenario": "modified",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.024820963541666668,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "modified",
+          "identity": "B",
+          "label": "rectangle",
+          "before_box": [
+            201,
+            73,
+            262,
+            113
+          ],
+          "after_box": [
+            201,
+            73,
+            262,
+            113
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "modified",
+          "label": "rectangle",
+          "before_box": [
+            201,
+            73,
+            262,
+            113
+          ],
+          "after_box": [
+            201,
+            73,
+            262,
+            113
+          ],
+          "confidence": 0.931
+        }
+      ],
+      "explanation": "The rectangle matched across the views and appears potentially modified [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "09bdf3844f8055208a6fb4c2eb6485bb22b4f8a02b8f738b65394d9f2d89faf2"
+    },
+    {
+      "id": "temple-mixed-29",
+      "source": "temple",
+      "scenario": "mixed",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.5780131022135416,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 2,
+        "truth": 2,
+        "proposed": 2
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3
+      },
+      "truth": [
+        {
+          "kind": "relocated",
+          "identity": "A",
+          "label": "circle",
+          "before_box": [
+            82,
+            62,
+            126,
+            106
+          ],
+          "after_box": [
+            95,
+            131,
+            139,
+            175
+          ]
+        },
+        {
+          "kind": "removed",
+          "identity": "C",
+          "label": "triangle",
+          "before_box": [
+            140,
+            152,
+            192,
+            199
+          ],
+          "after_box": null
+        },
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            291,
+            145,
+            335,
+            189
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "relocated",
+          "label": "circle",
+          "before_box": [
+            82,
+            62,
+            126,
+            106
+          ],
+          "after_box": [
+            95,
+            131,
+            139,
+            175
+          ],
+          "confidence": 0.856
+        },
+        {
+          "id": "C02",
+          "kind": "removed",
+          "label": "triangle",
+          "before_box": [
+            140,
+            152,
+            192,
+            199
+          ],
+          "after_box": null,
+          "confidence": 0.97
+        },
+        {
+          "id": "C03",
+          "kind": "added",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            291,
+            145,
+            335,
+            189
+          ],
+          "confidence": 0.993
+        }
+      ],
+      "explanation": "The circle matched across the views and appears relocated [C01]. The triangle was detected only in the earlier view and is classified as removed [C02]. The circle was detected only in the later view and is classified as added [C03].",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "ee432e4e52998c8332fbc4ae09a9b722b9311c469089fe2d89045dda3fd75e7b"
+    },
+    {
+      "id": "temple-faint_addition-29",
+      "source": "temple",
+      "scenario": "faint_addition",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.013010660807291666,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 1
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 7
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            291,
+            145,
+            335,
+            189
+          ]
+        }
+      ],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "7a9842104a1775153cb0de4c7ebee260efe1c5ce9ffab637ee3a314758a8ae28",
+      "after_sha256": "60c04d29e0d3bf966d596dae8da78e8a3ec0e767ee8a6cea3744c32ecdf9733a"
+    },
+    {
+      "id": "garden-unchanged-41",
+      "source": "garden",
+      "scenario": "unchanged",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.0,
+      "binary_truth": false,
+      "pixel_positive": false,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd"
+    },
+    {
+      "id": "garden-lighting-41",
+      "source": "garden",
+      "scenario": "lighting",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.18662516276041666,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "166951e38e5dbf28c50b8483fd0b375b44def8f415b5e5b65bb3c24d7bf3fa70"
+    },
+    {
+      "id": "garden-shadow-41",
+      "source": "garden",
+      "scenario": "shadow",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.28814697265625,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "24561c0eb4ff22ba367776eb69ba7184863d6b52836cdbfe58352b6d9ec74a35"
+    },
+    {
+      "id": "garden-viewpoint-41",
+      "source": "garden",
+      "scenario": "viewpoint",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.15681966145833334,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.91313186486016,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "5def96b436ebae527b80afb347c398bc65c0fbe6ed979bc78e51dc9a3b5e507d"
+    },
+    {
+      "id": "garden-jpeg_blur-41",
+      "source": "garden",
+      "scenario": "jpeg_blur",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.034393310546875,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.595430453015068,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "a3ff7d1816958f2a49d8957cb4600acbf83043ecac78a8595a53de2527b703e4"
+    },
+    {
+      "id": "garden-added-41",
+      "source": "garden",
+      "scenario": "added",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.015421549479166666,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 7.0,
+        "matched": 7,
+        "truth": 7
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            287,
+            157,
+            331,
+            201
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "added",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            287,
+            157,
+            331,
+            201
+          ],
+          "confidence": 0.993
+        }
+      ],
+      "explanation": "The circle was detected only in the later view and is classified as added [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "95db7e5a18c3545303e5e9a05d44465c6358291bfcc67b00928945c2724e5367"
+    },
+    {
+      "id": "garden-removed-41",
+      "source": "garden",
+      "scenario": "removed",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.012664794921875,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 5.0,
+        "matched": 5,
+        "truth": 5
+      },
+      "matching": {
+        "correct": 2,
+        "truth": 2,
+        "proposed": 2
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "removed",
+          "identity": "C",
+          "label": "triangle",
+          "before_box": [
+            136,
+            164,
+            188,
+            211
+          ],
+          "after_box": null
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "triangle",
+          "before_box": [
+            136,
+            164,
+            188,
+            211
+          ],
+          "after_box": null,
+          "confidence": 0.97
+        }
+      ],
+      "explanation": "The triangle was detected only in the earlier view and is classified as removed [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "aff920b65cb28de491d55de905ca7e2d45919646d59447d5a2f24f09deba3692"
+    },
+    {
+      "id": "garden-relocated-41",
+      "source": "garden",
+      "scenario": "relocated",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.029276529947916668,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "relocated",
+          "identity": "A",
+          "label": "circle",
+          "before_box": [
+            78,
+            74,
+            122,
+            118
+          ],
+          "after_box": [
+            160,
+            79,
+            197,
+            123
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "relocated",
+          "label": "circle",
+          "before_box": [
+            78,
+            74,
+            122,
+            118
+          ],
+          "after_box": [
+            160,
+            79,
+            197,
+            123
+          ],
+          "confidence": 0.76
+        }
+      ],
+      "explanation": "The circle matched across the views and appears relocated [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "143e3dd5be9f1325afbc1f1c7f45aa16b3a43ef6b7af7d65c40db03d45c95274"
+    },
+    {
+      "id": "garden-modified-41",
+      "source": "garden",
+      "scenario": "modified",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.024820963541666668,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 1,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "modified",
+          "identity": "B",
+          "label": "rectangle",
+          "before_box": [
+            197,
+            85,
+            258,
+            125
+          ],
+          "after_box": [
+            197,
+            85,
+            258,
+            125
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "modified",
+          "label": "rectangle",
+          "before_box": [
+            197,
+            85,
+            258,
+            125
+          ],
+          "after_box": [
+            197,
+            85,
+            258,
+            125
+          ],
+          "confidence": 0.937
+        }
+      ],
+      "explanation": "The rectangle matched across the views and appears potentially modified [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "3be1fb44600894b1cb0493eb40f8d7047f7c29289923f709c3d831a719b73cfb"
+    },
+    {
+      "id": "garden-mixed-41",
+      "source": "garden",
+      "scenario": "mixed",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.20915730794270834,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 6
+      },
+      "matching": {
+        "correct": 2,
+        "truth": 2,
+        "proposed": 2
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3
+      },
+      "truth": [
+        {
+          "kind": "relocated",
+          "identity": "A",
+          "label": "circle",
+          "before_box": [
+            78,
+            74,
+            122,
+            118
+          ],
+          "after_box": [
+            91,
+            143,
+            135,
+            187
+          ]
+        },
+        {
+          "kind": "removed",
+          "identity": "C",
+          "label": "triangle",
+          "before_box": [
+            136,
+            164,
+            188,
+            211
+          ],
+          "after_box": null
+        },
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            287,
+            157,
+            331,
+            201
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "relocated",
+          "label": "circle",
+          "before_box": [
+            78,
+            74,
+            122,
+            118
+          ],
+          "after_box": [
+            91,
+            143,
+            135,
+            187
+          ],
+          "confidence": 0.855
+        },
+        {
+          "id": "C02",
+          "kind": "removed",
+          "label": "triangle",
+          "before_box": [
+            136,
+            164,
+            188,
+            211
+          ],
+          "after_box": null,
+          "confidence": 0.97
+        },
+        {
+          "id": "C03",
+          "kind": "added",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            287,
+            157,
+            331,
+            201
+          ],
+          "confidence": 0.993
+        }
+      ],
+      "explanation": "The circle matched across the views and appears relocated [C01]. The triangle was detected only in the earlier view and is classified as removed [C02]. The circle was detected only in the later view and is classified as added [C03].",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "64f5bfd93d6dce68c5f940695d8fcdfe1a9944361700ba66c6ace82ee32f3745"
+    },
+    {
+      "id": "garden-faint_addition-41",
+      "source": "garden",
+      "scenario": "faint_addition",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.015421549479166666,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 1
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "segmentation": {
+        "iou_sum": 6.0,
+        "matched": 6,
+        "truth": 7
+      },
+      "matching": {
+        "correct": 3,
+        "truth": 3,
+        "proposed": 3
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            287,
+            157,
+            331,
+            201
+          ]
+        }
+      ],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "0096f78e2e5aa9ecc289eccfa649bc8f76528b193879b03a53159d1e1e761acd",
+      "after_sha256": "520115a55b33f2216e4f3a4c7fad6129b37ef9ba90fb47c37c8039dec3c2b04d"
+    },
+    {
+      "id": "temple-natural_lighting-17",
+      "source": "temple",
+      "scenario": "natural_lighting",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.5520426432291666,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": true,
+      "detection": {
+        "tp": 0,
+        "fp": 53,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 0
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 24
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 0,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3
+      },
+      "truth": [],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            112,
+            151,
+            132,
+            156
+          ],
+          "after_box": [
+            112,
+            151,
+            132,
+            156
+          ],
+          "confidence": 0.49
+        },
+        {
+          "id": "C02",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            179,
+            233,
+            187,
+            250
+          ],
+          "after_box": [
+            118,
+            29,
+            129,
+            34
+          ],
+          "confidence": 0.381
+        },
+        {
+          "id": "C03",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": null,
+          "after_box": [
+            129,
+            164,
+            149,
+            169
+          ],
+          "confidence": 0.49
+        }
+      ],
+      "explanation": "The triangle has an ambiguous correspondence and requires review [C01]. The triangle has an ambiguous correspondence and requires review [C02]. The triangle has an ambiguous correspondence and requires review [C03].",
+      "explanation_mode": "template",
+      "before_sha256": "2a27c4e1dc8181f3eb329fdfba1366301eba60c19e814e748ffbd0dccfb08718",
+      "after_sha256": "4d3cacd377e61c6e9ed10c203525efeb871be047f34766f162ec9e20926eda16"
+    },
+    {
+      "id": "temple-natural_viewpoint-17",
+      "source": "temple",
+      "scenario": "natural_viewpoint",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.3170572916666667,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": true,
+      "detection": {
+        "tp": 0,
+        "fp": 52,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 0
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 17
+      },
+      "grounding": {
+        "supported": 12,
+        "visually_correct": 0,
+        "assertions": 12,
+        "evidence_records": 12,
+        "cited_records": 12
+      },
+      "truth": [],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            74,
+            95,
+            105,
+            100
+          ],
+          "after_box": [
+            73,
+            100,
+            104,
+            106
+          ],
+          "confidence": 0.44
+        },
+        {
+          "id": "C02",
+          "kind": "ambiguous",
+          "label": "circle",
+          "before_box": [
+            73,
+            100,
+            104,
+            106
+          ],
+          "after_box": [
+            175,
+            101,
+            191,
+            106
+          ],
+          "confidence": 0.49
+        },
+        {
+          "id": "C03",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            175,
+            101,
+            192,
+            106
+          ],
+          "after_box": [
+            118,
+            29,
+            128,
+            34
+          ],
+          "confidence": 0.49
+        },
+        {
+          "id": "C04",
+          "kind": "relocated",
+          "label": "triangle",
+          "before_box": [
+            345,
+            123,
+            351,
+            130
+          ],
+          "after_box": [
+            360,
+            103,
+            367,
+            114
+          ],
+          "confidence": 0.713
+        },
+        {
+          "id": "C05",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            133,
+            149,
+            169,
+            155
+          ],
+          "after_box": [
+            107,
+            149,
+            171,
+            156
+          ],
+          "confidence": 0.49
+        },
+        {
+          "id": "C06",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            41,
+            161,
+            75,
+            168
+          ],
+          "after_box": [
+            46,
+            163,
+            75,
+            168
+          ],
+          "confidence": 0.49
+        },
+        {
+          "id": "C07",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            293,
+            180,
+            310,
+            189
+          ],
+          "after_box": [
+            223,
+            199,
+            232,
+            204
+          ],
+          "confidence": 0.458
+        },
+        {
+          "id": "C08",
+          "kind": "ambiguous",
+          "label": "circle",
+          "before_box": [
+            223,
+            199,
+            232,
+            204
+          ],
+          "after_box": [
+            321,
+            196,
+            328,
+            201
+          ],
+          "confidence": 0.49
+        },
+        {
+          "id": "C09",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            201,
+            222,
+            207,
+            230
+          ],
+          "after_box": [
+            201,
+            221,
+            211,
+            230
+          ],
+          "confidence": 0.49
+        },
+        {
+          "id": "C10",
+          "kind": "relocated",
+          "label": "triangle",
+          "before_box": [
+            179,
+            233,
+            187,
+            250
+          ],
+          "after_box": [
+            166,
+            233,
+            177,
+            245
+          ],
+          "confidence": 0.586
+        },
+        {
+          "id": "C11",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            112,
+            151,
+            132,
+            156
+          ],
+          "after_box": null,
+          "confidence": 0.49
+        },
+        {
+          "id": "C12",
+          "kind": "ambiguous",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            320,
+            221,
+            325,
+            227
+          ],
+          "confidence": 0.49
+        }
+      ],
+      "explanation": "The triangle has an ambiguous correspondence and requires review [C01]. The circle has an ambiguous correspondence and requires review [C02]. The triangle has an ambiguous correspondence and requires review [C03]. The triangle matched across the views and appears relocated [C04]. The triangle has an ambiguous correspondence and requires review [C05]. The triangle has an ambiguous correspondence and requires review [C06]. The triangle has an ambiguous correspondence and requires review [C07]. The circle has an ambiguous correspondence and requires review [C08]. The triangle has an ambiguous correspondence and requires review [C09]. The triangle matched across the views and appears relocated [C10]. The triangle has an ambiguous correspondence and requires review [C11]. The circle has an ambiguous correspondence and requires review [C12].",
+      "explanation_mode": "template",
+      "before_sha256": "2a27c4e1dc8181f3eb329fdfba1366301eba60c19e814e748ffbd0dccfb08718",
+      "after_sha256": "e8a7c29358004fe3e277a5fbb758b6711ff0bb752df8263fc05e1c0bc444b08f"
+    },
+    {
+      "id": "garden-natural_lighting-17",
+      "source": "garden",
+      "scenario": "natural_lighting",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.18266805013020834,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": true,
+      "detection": {
+        "tp": 0,
+        "fp": 5,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 0
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 2
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 0,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            95,
+            15,
+            116,
+            27
+          ],
+          "after_box": null,
+          "confidence": 0.49
+        }
+      ],
+      "explanation": "The triangle has an ambiguous correspondence and requires review [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "6f49fedf719473c36b8adfc43e19ce9bee3d1ee177ab15284b9e39fb53402c86",
+      "after_sha256": "5c95915e8082e66186d8e1c1b59995f54b656f4f340c49e7fbe9823d3cd515ed"
+    },
+    {
+      "id": "garden-natural_viewpoint-17",
+      "source": "garden",
+      "scenario": "natural_viewpoint",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.1724853515625,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": true,
+      "detection": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 0
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 2
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 0,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "ambiguous",
+          "label": "triangle",
+          "before_box": [
+            95,
+            15,
+            116,
+            27
+          ],
+          "after_box": [
+            261,
+            101,
+            270,
+            111
+          ],
+          "confidence": 0.452
+        }
+      ],
+      "explanation": "The triangle has an ambiguous correspondence and requires review [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "6f49fedf719473c36b8adfc43e19ce9bee3d1ee177ab15284b9e39fb53402c86",
+      "after_sha256": "be7a49f5db280dc5c98466a731aba92194b9a53edba4b6b2d90e35fc9406108b"
+    },
+    {
+      "id": "panel-ambiguous-17",
+      "source": "panel",
+      "scenario": "ambiguous",
+      "task": "ambiguous",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.045735677083333336,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": true,
+      "detection": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "segmentation": {
+        "iou_sum": 4.0,
+        "matched": 4,
+        "truth": 4
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 2,
+        "proposed": 0
+      },
+      "grounding": {
+        "supported": 2,
+        "visually_correct": 0,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      },
+      "truth": [
+        {
+          "kind": "relocated",
+          "identity": "X",
+          "label": "circle",
+          "before_box": [
+            139,
+            103,
+            177,
+            141
+          ],
+          "after_box": [
+            176,
+            67,
+            214,
+            105
+          ]
+        },
+        {
+          "kind": "relocated",
+          "identity": "Y",
+          "label": "circle",
+          "before_box": [
+            214,
+            103,
+            252,
+            141
+          ],
+          "after_box": [
+            177,
+            139,
+            215,
+            177
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "ambiguous",
+          "label": "circle",
+          "before_box": [
+            139,
+            103,
+            177,
+            141
+          ],
+          "after_box": [
+            176,
+            67,
+            214,
+            105
+          ],
+          "confidence": 0.49
+        },
+        {
+          "id": "C02",
+          "kind": "ambiguous",
+          "label": "circle",
+          "before_box": [
+            214,
+            103,
+            252,
+            141
+          ],
+          "after_box": [
+            177,
+            139,
+            215,
+            177
+          ],
+          "confidence": 0.49
+        }
+      ],
+      "explanation": "The circle has an ambiguous correspondence and requires review [C01]. The circle has an ambiguous correspondence and requires review [C02].",
+      "explanation_mode": "template",
+      "before_sha256": "8e8868b0f652ef86ae04505f1b5c2a70e7b97c908d76497fbf6cc62303fd2820",
+      "after_sha256": "116408674f33f9d61a057234b2b013fa498f3050ba1038f0294f9fb518bf9741"
+    },
+    {
+      "id": "panel-unregisterable-17",
+      "source": "panel",
+      "scenario": "unregisterable",
+      "task": "unregisterable",
+      "reliable": false,
+      "registration_reason": "insufficient_matches",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.015421549479166666,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 1
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 0
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "D",
+          "label": "circle",
+          "before_box": null,
+          "after_box": [
+            288,
+            155,
+            332,
+            199
+          ]
+        }
+      ],
+      "predicted": [],
+      "explanation": "The views could not be reliably aligned. Object changes are undetermined.",
+      "explanation_mode": "alignment-abstention",
+      "before_sha256": "f84b5fa70422d907d274658b07c842a71d3a1cb8da9cfe80750775029a591b4b",
+      "after_sha256": "f5f823056678184a520365086bd7f99217d8b77f69ac65d116e93ce70092a7e7"
+    }
+  ],
+  "metrics": {
+    "pixel_pair": {
+      "tp": 18,
+      "fp": 16,
+      "fn": 0,
+      "precision": 0.529412,
+      "recall": 1.0,
+      "f1": 0.692308
+    },
+    "semantic_pair": {
+      "tp": 15,
+      "fp": 1,
+      "fn": 3,
+      "precision": 0.9375,
+      "recall": 0.833333,
+      "f1": 0.882353
+    },
+    "detection": {
+      "tp": 198,
+      "fp": 116,
+      "fn": 3,
+      "precision": 0.630573,
+      "recall": 0.985075,
+      "f1": 0.768932
+    },
+    "events": {
+      "tp": 21,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.913043,
+      "recall": 0.875,
+      "f1": 0.893617
+    },
+    "segmentation": {
+      "iou_sum": 196.35441309971003,
+      "matched": 198,
+      "truth": 201,
+      "matched_iou": 0.991689,
+      "end_to_end_iou": 0.976888
+    },
+    "matching": {
+      "correct": 93,
+      "truth": 93,
+      "proposed": 138,
+      "accuracy": 1.0,
+      "precision": 0.673913
+    },
+    "grounding": {
+      "supported": 38,
+      "visually_correct": 21,
+      "assertions": 38,
+      "evidence_records": 38,
+      "cited_records": 38,
+      "evidence_precision": 1.0,
+      "visual_precision": 0.552632,
+      "citation_coverage": 1.0
+    },
+    "coverage": {
+      "accepted": 37,
+      "scored": 37
+    },
+    "nuisance": {
+      "pairs": 19,
+      "accepted": 19,
+      "semantic_flags": 1,
+      "operational_alerts": 1,
+      "pixel_flags": 16
+    },
+    "reviews": [
+      {
+        "id": "panel-ambiguous-17",
+        "task": "ambiguous",
+        "accepted": true,
+        "ambiguity_seen": true,
+        "operational_alert": false,
+        "semantic_positive": false
+      },
+      {
+        "id": "panel-unregisterable-17",
+        "task": "unregisterable",
+        "accepted": false,
+        "ambiguity_seen": false,
+        "operational_alert": false,
+        "semantic_positive": false
+      }
+    ]
+  },
+  "scenarios": {
+    "added": {
+      "pixel_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "semantic_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "detection": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "segmentation": {
+        "iou_sum": 21.0,
+        "matched": 21,
+        "truth": 21,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 1.0
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3,
+        "evidence_precision": 1.0,
+        "visual_precision": 1.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 0,
+        "accepted": 0,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "faint_addition": {
+      "pixel_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 3,
+        "precision": 1.0,
+        "recall": 0.857143,
+        "f1": 0.923077
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "segmentation": {
+        "iou_sum": 18.0,
+        "matched": 18,
+        "truth": 21,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 0.857143
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0,
+        "evidence_precision": null,
+        "visual_precision": null,
+        "citation_coverage": null
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 0,
+        "accepted": 0,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "jpeg_blur": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "segmentation": {
+        "iou_sum": 16.67061953454129,
+        "matched": 18,
+        "truth": 18,
+        "matched_iou": 0.926146,
+        "end_to_end_iou": 0.926146
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0,
+        "evidence_precision": null,
+        "visual_precision": null,
+        "citation_coverage": null
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 3,
+        "accepted": 3,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 3
+      },
+      "reviews": []
+    },
+    "lighting": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "segmentation": {
+        "iou_sum": 18.0,
+        "matched": 18,
+        "truth": 18,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 1.0
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0,
+        "evidence_precision": null,
+        "visual_precision": null,
+        "citation_coverage": null
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 3,
+        "accepted": 3,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 3
+      },
+      "reviews": []
+    },
+    "mixed": {
+      "pixel_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "semantic_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "segmentation": {
+        "iou_sum": 18.0,
+        "matched": 18,
+        "truth": 18,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 1.0
+      },
+      "matching": {
+        "correct": 6,
+        "truth": 6,
+        "proposed": 6,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 9,
+        "visually_correct": 9,
+        "assertions": 9,
+        "evidence_records": 9,
+        "cited_records": 9,
+        "evidence_precision": 1.0,
+        "visual_precision": 1.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 0,
+        "accepted": 0,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "modified": {
+      "pixel_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "semantic_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "segmentation": {
+        "iou_sum": 18.0,
+        "matched": 18,
+        "truth": 18,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 1.0
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3,
+        "evidence_precision": 1.0,
+        "visual_precision": 1.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 0,
+        "accepted": 0,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "natural_lighting": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "detection": {
+        "tp": 0,
+        "fp": 58,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 0,
+        "matched_iou": null,
+        "end_to_end_iou": null
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 26,
+        "accuracy": null,
+        "precision": 0.0
+      },
+      "grounding": {
+        "supported": 4,
+        "visually_correct": 0,
+        "assertions": 4,
+        "evidence_records": 4,
+        "cited_records": 4,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 2,
+        "scored": 2
+      },
+      "nuisance": {
+        "pairs": 2,
+        "accepted": 2,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 2
+      },
+      "reviews": []
+    },
+    "natural_viewpoint": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "detection": {
+        "tp": 0,
+        "fp": 58,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 0,
+        "matched_iou": null,
+        "end_to_end_iou": null
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 19,
+        "accuracy": null,
+        "precision": 0.0
+      },
+      "grounding": {
+        "supported": 13,
+        "visually_correct": 0,
+        "assertions": 13,
+        "evidence_records": 13,
+        "cited_records": 13,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 2,
+        "scored": 2
+      },
+      "nuisance": {
+        "pairs": 2,
+        "accepted": 2,
+        "semantic_flags": 1,
+        "operational_alerts": 1,
+        "pixel_flags": 2
+      },
+      "reviews": []
+    },
+    "relocated": {
+      "pixel_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "semantic_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "segmentation": {
+        "iou_sum": 18.0,
+        "matched": 18,
+        "truth": 18,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 1.0
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3,
+        "evidence_precision": 1.0,
+        "visual_precision": 1.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 0,
+        "accepted": 0,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "removed": {
+      "pixel_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "semantic_pair": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "detection": {
+        "tp": 15,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "segmentation": {
+        "iou_sum": 15.0,
+        "matched": 15,
+        "truth": 15,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 1.0
+      },
+      "matching": {
+        "correct": 6,
+        "truth": 6,
+        "proposed": 6,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 3,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3,
+        "evidence_precision": 1.0,
+        "visual_precision": 1.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 0,
+        "accepted": 0,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "shadow": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "segmentation": {
+        "iou_sum": 18.0,
+        "matched": 18,
+        "truth": 18,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 1.0
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0,
+        "evidence_precision": null,
+        "visual_precision": null,
+        "citation_coverage": null
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 3,
+        "accepted": 3,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 3
+      },
+      "reviews": []
+    },
+    "unchanged": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "segmentation": {
+        "iou_sum": 18.0,
+        "matched": 18,
+        "truth": 18,
+        "matched_iou": 1.0,
+        "end_to_end_iou": 1.0
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0,
+        "evidence_precision": null,
+        "visual_precision": null,
+        "citation_coverage": null
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 3,
+        "accepted": 3,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "viewpoint": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "detection": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "segmentation": {
+        "iou_sum": 17.68379356516874,
+        "matched": 18,
+        "truth": 18,
+        "matched_iou": 0.982433,
+        "end_to_end_iou": 0.982433
+      },
+      "matching": {
+        "correct": 9,
+        "truth": 9,
+        "proposed": 9,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0,
+        "evidence_precision": null,
+        "visual_precision": null,
+        "citation_coverage": null
+      },
+      "coverage": {
+        "accepted": 3,
+        "scored": 3
+      },
+      "nuisance": {
+        "pairs": 3,
+        "accepted": 3,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 3
+      },
+      "reviews": []
+    }
+  },
+  "sources": {
+    "garden": {
+      "pixel_pair": {
+        "tp": 6,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.666667
+      },
+      "semantic_pair": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "f1": 0.909091
+      },
+      "detection": {
+        "tp": 66,
+        "fp": 11,
+        "fn": 1,
+        "precision": 0.857143,
+        "recall": 0.985075,
+        "f1": 0.916667
+      },
+      "events": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.933333
+      },
+      "segmentation": {
+        "iou_sum": 65.50856231787523,
+        "matched": 66,
+        "truth": 67,
+        "matched_iou": 0.992554,
+        "end_to_end_iou": 0.97774
+      },
+      "matching": {
+        "correct": 31,
+        "truth": 31,
+        "proposed": 35,
+        "accuracy": 1.0,
+        "precision": 0.885714
+      },
+      "grounding": {
+        "supported": 9,
+        "visually_correct": 7,
+        "assertions": 9,
+        "evidence_records": 9,
+        "cited_records": 9,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.777778,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 13,
+        "scored": 13
+      },
+      "nuisance": {
+        "pairs": 7,
+        "accepted": 7,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 6
+      },
+      "reviews": []
+    },
+    "panel": {
+      "pixel_pair": {
+        "tp": 6,
+        "fp": 4,
+        "fn": 0,
+        "precision": 0.6,
+        "recall": 1.0,
+        "f1": 0.75
+      },
+      "semantic_pair": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.833333,
+        "f1": 0.909091
+      },
+      "detection": {
+        "tp": 66,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.985075,
+        "f1": 0.992481
+      },
+      "events": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 1,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.933333
+      },
+      "segmentation": {
+        "iou_sum": 65.3208667180048,
+        "matched": 66,
+        "truth": 67,
+        "matched_iou": 0.98971,
+        "end_to_end_iou": 0.974938
+      },
+      "matching": {
+        "correct": 31,
+        "truth": 31,
+        "proposed": 31,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 7,
+        "visually_correct": 7,
+        "assertions": 7,
+        "evidence_records": 7,
+        "cited_records": 7,
+        "evidence_precision": 1.0,
+        "visual_precision": 1.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 11,
+        "scored": 11
+      },
+      "nuisance": {
+        "pairs": 5,
+        "accepted": 5,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 4
+      },
+      "reviews": []
+    },
+    "temple": {
+      "pixel_pair": {
+        "tp": 6,
+        "fp": 6,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.666667
+      },
+      "semantic_pair": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.833333,
+        "recall": 0.833333,
+        "f1": 0.833333
+      },
+      "detection": {
+        "tp": 66,
+        "fp": 105,
+        "fn": 1,
+        "precision": 0.385965,
+        "recall": 0.985075,
+        "f1": 0.554622
+      },
+      "events": {
+        "tp": 7,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.777778,
+        "recall": 0.875,
+        "f1": 0.823529
+      },
+      "segmentation": {
+        "iou_sum": 65.52498406383002,
+        "matched": 66,
+        "truth": 67,
+        "matched_iou": 0.992803,
+        "end_to_end_iou": 0.977985
+      },
+      "matching": {
+        "correct": 31,
+        "truth": 31,
+        "proposed": 72,
+        "accuracy": 1.0,
+        "precision": 0.430556
+      },
+      "grounding": {
+        "supported": 22,
+        "visually_correct": 7,
+        "assertions": 22,
+        "evidence_records": 22,
+        "cited_records": 22,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.318182,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 13,
+        "scored": 13
+      },
+      "nuisance": {
+        "pairs": 7,
+        "accepted": 7,
+        "semantic_flags": 1,
+        "operational_alerts": 1,
+        "pixel_flags": 6
+      },
+      "reviews": []
+    }
+  }
+}

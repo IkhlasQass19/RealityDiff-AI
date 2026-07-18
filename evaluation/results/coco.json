@@ -1,0 +1,1124 @@
+{
+  "provenance": {
+    "suite": "coco",
+    "profile": "learned",
+    "domain": "general",
+    "python": "3.12.14",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "configuration": {
+      "RD_DETECTION_THRESHOLD": ".35",
+      "RD_MAX_DETECTIONS": "64",
+      "RD_DEVICE": "cpu",
+      "RD_MAX_SIDE": "1280",
+      "RD_CLIP_MODEL": "ViT-B-32",
+      "RD_SAM_TYPE": "vit_b"
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "pillow": "13.0.0",
+      "scipy": "1.17.0",
+      "opencv-python": "4.13.0.92",
+      "torch": "2.8.0+cpu",
+      "ultralytics": "8.4.224",
+      "open-clip-torch": "3.3.0",
+      "segment-anything": "1.0"
+    },
+    "weights": {
+      "RD_YOLO_WEIGHTS": {
+        "file": "yolo11n.pt",
+        "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+      },
+      "RD_SAM_WEIGHTS": {
+        "file": "sam_vit_b_01ec64.pth",
+        "sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912"
+      },
+      "RD_CLIP_WEIGHTS": {
+        "file": "open_clip_model.safetensors",
+        "sha256": "ac4f8c4b88af6d963118cbf40ad93176d092abbedfcb752601ae1866352656e6"
+      }
+    },
+    "rule_sha256": "8c635611f8e853e8d24a6ba7c97eb2ba30ce26eb8a8f7c4e473f297f6c439615",
+    "source_sha256": {
+      "realitydiff/__init__.py": "335e49e1e550cc4336dc805a93307933b37de9a1667cd1c1399bfff2e500b0af",
+      "realitydiff/api.py": "37476e3a45260da2439af60e86b6653100ba2193bcb70fca353f38344162e3da",
+      "realitydiff/engine.py": "4f4c0d83a99fd91bf504c2aadfbd11ebe1418e008f796619e87caca9abfcb015",
+      "realitydiff/ingest.py": "9d9da5874e57333c160cf0e0a0dbd43d4a2bc78e5ed9be509a342bae48ffd989",
+      "realitydiff/local_vlm.py": "e023b3e7905795adede0cb49450e3fce581200c61a266da4d12cbc8e94f5c411",
+      "realitydiff/reasoning.py": "22143c6f9bf9d20a3e8d7e784fbdffd164a2ba209286370592f6d000e49d9f5c",
+      "realitydiff/rules.py": "5ac5a5631be45970eb614fd9994b18d20521d437c21da8672e6611ff3d448f30",
+      "realitydiff/search.py": "b4284c55c338a50e299d52db07352d80bfd0409288608da796c4c39448d7920e",
+      "realitydiff/storage.py": "e19cc975942286f49847ea2f3c7402d217b08f6da318a5a686a796c2eb7b2f7c",
+      "realitydiff/vision/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "realitydiff/vision/matching.py": "99eca718778d7181dd05c1c7b224640746c540480e480a4eb56f4afb44387f32",
+      "realitydiff/vision/perception.py": "3a61354bf93ffa68a511ee633866c5d351b85801d02d88ca93ae05941aeda796",
+      "realitydiff/vision/registration.py": "ec5a55804167c3f931468ab6e9881caff16e392611460b0e34925291c54f000a",
+      "realitydiff/web.py": "589bf8c61313ebe9bd612ea2de83dfedee5b5ea5d723eadb8e7759a1ce2f9a2a",
+      "evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "evaluation/coco.py": "bc3a1410e39e20f33847a4e54481e4161db1f3f6e1229cf95b0e0863cf73239d",
+      "evaluation/dataset.py": "0f5343606f92c344f58f5bd36e329368fcaeafbd8fa9d62148dea92a5deda61a",
+      "evaluation/metrics.py": "3863aba0c6922a2913074e0e4ae1daa747e269ecd669ffa6ae2a8f9e83191310",
+      "evaluation/runner.py": "a1477b14cd33ab113f98972172319e5a40443043d605bb2d39f5cb3447e5de4a",
+      "evaluation/vlm.py": "4a448e94c41b8ac179a0fe5b0afdbd29ce440ec500189da79923b330ce6c90be",
+      "realitydiff/config/rules.json": "8c635611f8e853e8d24a6ba7c97eb2ba30ce26eb8a8f7c4e473f297f6c439615"
+    },
+    "started_utc": "2026-12-01T13:40:58.931858+00:00",
+    "inference_and_scoring_seconds": 68.27,
+    "explanation_modes": {
+      "template": 8
+    }
+  },
+  "cases": [
+    {
+      "id": "coco-15272-lighting",
+      "source": "coco-15272",
+      "scenario": "lighting",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.6094044811320755,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 2
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 2
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 1,
+        "proposed": 1
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "fe62389e31b4b1044fdbfb523748d5c5846f5c3a4c849d03ff581a6875fb9f5e",
+      "after_sha256": "bf026942495dcc34aaa80ca4dd37d8ecc164f8ff79c0ce11cf51ce6ce85875c0"
+    },
+    {
+      "id": "coco-15272-viewpoint",
+      "source": "coco-15272",
+      "scenario": "viewpoint",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.6581478478773585,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 2
+      },
+      "events": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 2
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 1,
+        "proposed": 1
+      },
+      "grounding": {
+        "supported": 2,
+        "visually_correct": 0,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      },
+      "truth": [],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "added",
+          "label": "bowl",
+          "before_box": null,
+          "after_box": [
+            49,
+            37,
+            127,
+            124
+          ],
+          "confidence": 0.532
+        },
+        {
+          "id": "C02",
+          "kind": "added",
+          "label": "bowl",
+          "before_box": null,
+          "after_box": [
+            126,
+            43,
+            202,
+            129
+          ],
+          "confidence": 0.366
+        }
+      ],
+      "explanation": "The bowl was detected only in the later view and is classified as added [C01]. The bowl was detected only in the later view and is classified as added [C02].",
+      "explanation_mode": "template",
+      "before_sha256": "fe62389e31b4b1044fdbfb523748d5c5846f5c3a4c849d03ff581a6875fb9f5e",
+      "after_sha256": "20c2d2e2a7ab7588b3ad3f9a6a2bd6a929aa17adde72ab71cd3db1cf647bb983"
+    },
+    {
+      "id": "coco-15272-removed",
+      "source": "coco-15272",
+      "scenario": "removed",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.06584610849056603,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1
+      },
+      "events": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 1
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 0
+      },
+      "grounding": {
+        "supported": 1,
+        "visually_correct": 0,
+        "assertions": 1,
+        "evidence_records": 1,
+        "cited_records": 1
+      },
+      "truth": [
+        {
+          "kind": "removed",
+          "identity": "407642",
+          "label": "traffic light",
+          "before_box": [
+            41.95,
+            38.91,
+            276.42,
+            136.78
+          ],
+          "after_box": null
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "bowl",
+          "before_box": [
+            200,
+            48,
+            278,
+            137
+          ],
+          "after_box": null,
+          "confidence": 0.422
+        }
+      ],
+      "explanation": "The bowl was detected only in the earlier view and is classified as removed [C01].",
+      "explanation_mode": "template",
+      "before_sha256": "fe62389e31b4b1044fdbfb523748d5c5846f5c3a4c849d03ff581a6875fb9f5e",
+      "after_sha256": "a9f3456171f61f3bb424f0e879e39f1df255cdc4066fbf4094046bfa48f826ca"
+    },
+    {
+      "id": "coco-15272-added",
+      "source": "coco-15272",
+      "scenario": "added",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.06584610849056603,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 1
+      },
+      "events": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 1
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 1
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 0
+      },
+      "grounding": {
+        "supported": 2,
+        "visually_correct": 0,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "407642",
+          "label": "traffic light",
+          "before_box": null,
+          "after_box": [
+            41.95,
+            38.91,
+            276.42,
+            136.78
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "added",
+          "label": "bowl",
+          "before_box": null,
+          "after_box": [
+            201,
+            48,
+            278,
+            137
+          ],
+          "confidence": 0.458
+        },
+        {
+          "id": "C02",
+          "kind": "added",
+          "label": "bowl",
+          "before_box": null,
+          "after_box": [
+            126,
+            43,
+            202,
+            130
+          ],
+          "confidence": 0.355
+        }
+      ],
+      "explanation": "The bowl was detected only in the later view and is classified as added [C01]. The bowl was detected only in the later view and is classified as added [C02].",
+      "explanation_mode": "template",
+      "before_sha256": "a9f3456171f61f3bb424f0e879e39f1df255cdc4066fbf4094046bfa48f826ca",
+      "after_sha256": "fe62389e31b4b1044fdbfb523748d5c5846f5c3a4c849d03ff581a6875fb9f5e"
+    },
+    {
+      "id": "coco-15746-lighting",
+      "source": "coco-15746",
+      "scenario": "lighting",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.4172936182669789,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 1.8646276494889746,
+        "matched": 2,
+        "truth": 2
+      },
+      "matching": {
+        "correct": 1,
+        "truth": 1,
+        "proposed": 1
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "92d169eea204e12ebbaf3180321870f0a8c5f67f494f158cb6dd7be77cfa9980",
+      "after_sha256": "d16dbd7c17aaedcbaf8147b273baa9121da1aa11beca8887a8015a356f5f8d70"
+    },
+    {
+      "id": "coco-15746-viewpoint",
+      "source": "coco-15746",
+      "scenario": "viewpoint",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.5215749414519907,
+      "binary_truth": false,
+      "pixel_positive": true,
+      "semantic_positive": false,
+      "operational_alert": false,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 1.8604223201688745,
+        "matched": 2,
+        "truth": 2
+      },
+      "matching": {
+        "correct": 1,
+        "truth": 1,
+        "proposed": 1
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0
+      },
+      "truth": [],
+      "predicted": [],
+      "explanation": "The comparison found no object-level change in the aligned inspection area.",
+      "explanation_mode": "template",
+      "before_sha256": "92d169eea204e12ebbaf3180321870f0a8c5f67f494f158cb6dd7be77cfa9980",
+      "after_sha256": "d0d2f5460a33109fc4e1d534f3c4ff65473b78b22e57f000e8c47af9386a0f1b"
+    },
+    {
+      "id": "coco-15746-removed",
+      "source": "coco-15746",
+      "scenario": "removed",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.16967944964871196,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 0.9324725526530775,
+        "matched": 1,
+        "truth": 1
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 0
+      },
+      "grounding": {
+        "supported": 2,
+        "visually_correct": 1,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      },
+      "truth": [
+        {
+          "kind": "removed",
+          "identity": "417096",
+          "label": "fire hydrant",
+          "before_box": [
+            71.5,
+            197.7,
+            350.08,
+            575.37
+          ],
+          "after_box": null
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "fire hydrant",
+          "before_box": [
+            70,
+            194,
+            350,
+            584
+          ],
+          "after_box": null,
+          "confidence": 0.938
+        },
+        {
+          "id": "C02",
+          "kind": "added",
+          "label": "umbrella",
+          "before_box": null,
+          "after_box": [
+            177,
+            491,
+            250,
+            578
+          ],
+          "confidence": 0.473
+        }
+      ],
+      "explanation": "The fire hydrant was detected only in the earlier view and is classified as removed [C01]. The umbrella was detected only in the later view and is classified as added [C02].",
+      "explanation_mode": "template",
+      "before_sha256": "92d169eea204e12ebbaf3180321870f0a8c5f67f494f158cb6dd7be77cfa9980",
+      "after_sha256": "0daf8a963f296c9dd772599e3fdc6c3cae8e85828a8e09a7cca0f8b8eef2ec18"
+    },
+    {
+      "id": "coco-15746-added",
+      "source": "coco-15746",
+      "scenario": "added",
+      "task": "scored",
+      "reliable": true,
+      "registration_reason": "accepted",
+      "registration_method": "ORB + RANSAC",
+      "raw_fraction": 0.16967944964871196,
+      "binary_truth": true,
+      "pixel_positive": true,
+      "semantic_positive": true,
+      "operational_alert": true,
+      "ambiguity_seen": false,
+      "detection": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "events": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0
+      },
+      "segmentation": {
+        "iou_sum": 0.9323077536217445,
+        "matched": 1,
+        "truth": 1
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 0
+      },
+      "grounding": {
+        "supported": 2,
+        "visually_correct": 1,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2
+      },
+      "truth": [
+        {
+          "kind": "added",
+          "identity": "417096",
+          "label": "fire hydrant",
+          "before_box": null,
+          "after_box": [
+            71.5,
+            197.7,
+            350.08,
+            575.37
+          ]
+        }
+      ],
+      "predicted": [
+        {
+          "id": "C01",
+          "kind": "removed",
+          "label": "umbrella",
+          "before_box": [
+            177,
+            491,
+            251,
+            578
+          ],
+          "after_box": null,
+          "confidence": 0.454
+        },
+        {
+          "id": "C02",
+          "kind": "added",
+          "label": "fire hydrant",
+          "before_box": null,
+          "after_box": [
+            70,
+            195,
+            350,
+            584
+          ],
+          "confidence": 0.938
+        }
+      ],
+      "explanation": "The umbrella was detected only in the earlier view and is classified as removed [C01]. The fire hydrant was detected only in the later view and is classified as added [C02].",
+      "explanation_mode": "template",
+      "before_sha256": "0daf8a963f296c9dd772599e3fdc6c3cae8e85828a8e09a7cca0f8b8eef2ec18",
+      "after_sha256": "92d169eea204e12ebbaf3180321870f0a8c5f67f494f158cb6dd7be77cfa9980"
+    }
+  ],
+  "metrics": {
+    "pixel_pair": {
+      "tp": 4,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.666667
+    },
+    "semantic_pair": {
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.888889
+    },
+    "detection": {
+      "tp": 6,
+      "fp": 11,
+      "fn": 6,
+      "precision": 0.352941,
+      "recall": 0.5,
+      "f1": 0.413793
+    },
+    "events": {
+      "tp": 2,
+      "fp": 7,
+      "fn": 2,
+      "precision": 0.222222,
+      "recall": 0.5,
+      "f1": 0.307692
+    },
+    "segmentation": {
+      "iou_sum": 5.5898302759326715,
+      "matched": 6,
+      "truth": 12,
+      "matched_iou": 0.931638,
+      "end_to_end_iou": 0.465819
+    },
+    "matching": {
+      "correct": 2,
+      "truth": 4,
+      "proposed": 4,
+      "accuracy": 0.5,
+      "precision": 0.5
+    },
+    "grounding": {
+      "supported": 9,
+      "visually_correct": 2,
+      "assertions": 9,
+      "evidence_records": 9,
+      "cited_records": 9,
+      "evidence_precision": 1.0,
+      "visual_precision": 0.222222,
+      "citation_coverage": 1.0
+    },
+    "coverage": {
+      "accepted": 8,
+      "scored": 8
+    },
+    "nuisance": {
+      "pairs": 4,
+      "accepted": 4,
+      "semantic_flags": 1,
+      "operational_alerts": 0,
+      "pixel_flags": 4
+    },
+    "reviews": []
+  },
+  "scenarios": {
+    "added": {
+      "pixel_pair": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "semantic_pair": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "detection": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.333333
+      },
+      "events": {
+        "tp": 1,
+        "fp": 3,
+        "fn": 1,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.333333
+      },
+      "segmentation": {
+        "iou_sum": 0.9323077536217445,
+        "matched": 1,
+        "truth": 2,
+        "matched_iou": 0.932308,
+        "end_to_end_iou": 0.466154
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 0,
+        "accuracy": null,
+        "precision": null
+      },
+      "grounding": {
+        "supported": 4,
+        "visually_correct": 1,
+        "assertions": 4,
+        "evidence_records": 4,
+        "cited_records": 4,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.25,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 2,
+        "scored": 2
+      },
+      "nuisance": {
+        "pairs": 0,
+        "accepted": 0,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "lighting": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "detection": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      "events": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "segmentation": {
+        "iou_sum": 1.8646276494889746,
+        "matched": 2,
+        "truth": 4,
+        "matched_iou": 0.932314,
+        "end_to_end_iou": 0.466157
+      },
+      "matching": {
+        "correct": 1,
+        "truth": 2,
+        "proposed": 2,
+        "accuracy": 0.5,
+        "precision": 0.5
+      },
+      "grounding": {
+        "supported": 0,
+        "visually_correct": 0,
+        "assertions": 0,
+        "evidence_records": 0,
+        "cited_records": 0,
+        "evidence_precision": null,
+        "visual_precision": null,
+        "citation_coverage": null
+      },
+      "coverage": {
+        "accepted": 2,
+        "scored": 2
+      },
+      "nuisance": {
+        "pairs": 2,
+        "accepted": 2,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 2
+      },
+      "reviews": []
+    },
+    "removed": {
+      "pixel_pair": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "semantic_pair": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "detection": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.333333,
+        "recall": 0.5,
+        "f1": 0.4
+      },
+      "events": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.333333,
+        "recall": 0.5,
+        "f1": 0.4
+      },
+      "segmentation": {
+        "iou_sum": 0.9324725526530775,
+        "matched": 1,
+        "truth": 2,
+        "matched_iou": 0.932473,
+        "end_to_end_iou": 0.466236
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 0,
+        "proposed": 0,
+        "accuracy": null,
+        "precision": null
+      },
+      "grounding": {
+        "supported": 3,
+        "visually_correct": 1,
+        "assertions": 3,
+        "evidence_records": 3,
+        "cited_records": 3,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.333333,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 2,
+        "scored": 2
+      },
+      "nuisance": {
+        "pairs": 0,
+        "accepted": 0,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 0
+      },
+      "reviews": []
+    },
+    "viewpoint": {
+      "pixel_pair": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "semantic_pair": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "detection": {
+        "tp": 2,
+        "fp": 4,
+        "fn": 2,
+        "precision": 0.333333,
+        "recall": 0.5,
+        "f1": 0.4
+      },
+      "events": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0
+      },
+      "segmentation": {
+        "iou_sum": 1.8604223201688745,
+        "matched": 2,
+        "truth": 4,
+        "matched_iou": 0.930211,
+        "end_to_end_iou": 0.465106
+      },
+      "matching": {
+        "correct": 1,
+        "truth": 2,
+        "proposed": 2,
+        "accuracy": 0.5,
+        "precision": 0.5
+      },
+      "grounding": {
+        "supported": 2,
+        "visually_correct": 0,
+        "assertions": 2,
+        "evidence_records": 2,
+        "cited_records": 2,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 2,
+        "scored": 2
+      },
+      "nuisance": {
+        "pairs": 2,
+        "accepted": 2,
+        "semantic_flags": 1,
+        "operational_alerts": 0,
+        "pixel_flags": 2
+      },
+      "reviews": []
+    }
+  },
+  "sources": {
+    "coco-15272": {
+      "pixel_pair": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.666667
+      },
+      "semantic_pair": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.666667,
+        "recall": 1.0,
+        "f1": 0.8
+      },
+      "detection": {
+        "tp": 0,
+        "fp": 9,
+        "fn": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "events": {
+        "tp": 0,
+        "fp": 5,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "segmentation": {
+        "iou_sum": 0.0,
+        "matched": 0,
+        "truth": 6,
+        "matched_iou": null,
+        "end_to_end_iou": 0.0
+      },
+      "matching": {
+        "correct": 0,
+        "truth": 2,
+        "proposed": 2,
+        "accuracy": 0.0,
+        "precision": 0.0
+      },
+      "grounding": {
+        "supported": 5,
+        "visually_correct": 0,
+        "assertions": 5,
+        "evidence_records": 5,
+        "cited_records": 5,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.0,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 4,
+        "scored": 4
+      },
+      "nuisance": {
+        "pairs": 2,
+        "accepted": 2,
+        "semantic_flags": 1,
+        "operational_alerts": 0,
+        "pixel_flags": 2
+      },
+      "reviews": []
+    },
+    "coco-15746": {
+      "pixel_pair": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.666667
+      },
+      "semantic_pair": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "detection": {
+        "tp": 6,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.857143
+      },
+      "events": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.666667
+      },
+      "segmentation": {
+        "iou_sum": 5.5898302759326715,
+        "matched": 6,
+        "truth": 6,
+        "matched_iou": 0.931638,
+        "end_to_end_iou": 0.931638
+      },
+      "matching": {
+        "correct": 2,
+        "truth": 2,
+        "proposed": 2,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "grounding": {
+        "supported": 4,
+        "visually_correct": 2,
+        "assertions": 4,
+        "evidence_records": 4,
+        "cited_records": 4,
+        "evidence_precision": 1.0,
+        "visual_precision": 0.5,
+        "citation_coverage": 1.0
+      },
+      "coverage": {
+        "accepted": 4,
+        "scored": 4
+      },
+      "nuisance": {
+        "pairs": 2,
+        "accepted": 2,
+        "semantic_flags": 0,
+        "operational_alerts": 0,
+        "pixel_flags": 2
+      },
+      "reviews": []
+    }
+  }
+}
