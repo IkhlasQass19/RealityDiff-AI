@@ -1,0 +1,70 @@
+name: realitydiff
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg17
+    environment:
+      POSTGRES_USER: realitydiff
+      POSTGRES_DB: realitydiff
+      POSTGRES_PASSWORD: ${RD_DB_PASSWORD:-local-realitydiff}
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U realitydiff -d realitydiff"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+  api:
+    build:
+      context: .
+      args:
+        WITH_MODELS: ${WITH_MODELS:-false}
+        WITH_LOCAL_VLM: ${WITH_LOCAL_VLM:-false}
+        TORCH_INDEX_URL: ${TORCH_INDEX_URL:-https://download.pytorch.org/whl/cpu}
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://realitydiff:${RD_DB_PASSWORD:-local-realitydiff}@db:5432/realitydiff
+      RD_PROFILE: ${RD_PROFILE:-demo}
+      RD_DEVICE: ${RD_DEVICE:-cpu}
+      RD_MAX_SIDE: ${RD_MAX_SIDE:-1280}
+      RD_DETECTION_THRESHOLD: ${RD_DETECTION_THRESHOLD:-0.35}
+      RD_MAX_DETECTIONS: ${RD_MAX_DETECTIONS:-64}
+      RD_FRAME_CACHE_MB: ${RD_FRAME_CACHE_MB:-32}
+      RD_YOLO_WEIGHTS: /models/yolo11n.pt
+      RD_SAM_WEIGHTS: /models/sam_vit_b_01ec64.pth
+      RD_SAM_TYPE: vit_b
+      RD_CLIP_MODEL: ViT-B-32
+      RD_CLIP_WEIGHTS: /models/open_clip_model.safetensors
+      RD_SEARCH_MODE: ${RD_SEARCH_MODE:-hash}
+      RD_CACHE_REVISION: ${RD_CACHE_REVISION:-}
+      RD_RULES_PATH: /app/realitydiff/config/rules.json
+      RD_VLM_MODE: ${RD_VLM_MODE:-template}
+      RD_VLM_LOCAL_DIR: /models/smolvlm
+      RD_VLM_DEVICE: ${RD_VLM_DEVICE:-cpu}
+      RD_VLM_MODEL: ${RD_VLM_MODEL:-}
+      RD_VLM_BASE_URL: ${RD_VLM_BASE_URL:-}
+      RD_VLM_SEND_IMAGES: ${RD_VLM_SEND_IMAGES:-0}
+      RD_VLM_API_KEY: ${RD_VLM_API_KEY:-}
+    volumes:
+      - assets:/var/lib/realitydiff
+      - ./weights:/models:ro
+      - ./realitydiff/config/rules.json:/app/realitydiff/config/rules.json:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://localhost:8000/api/health', timeout=3).close()"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+  web:
+    build: ./frontend
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${RD_PORT:-8080}:8080"
+    restart: unless-stopped
+volumes:
+  assets:
+  postgres:

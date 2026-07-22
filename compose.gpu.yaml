@@ -1,0 +1,11 @@
+services:
+  api:
+    build:
+      args:
+        WITH_MODELS: "true"
+        TORCH_INDEX_URL: https://download.pytorch.org/whl/cu128
+    gpus: all
+    environment:
+      RD_PROFILE: learned
+      RD_DEVICE: cuda
+      RD_SEARCH_MODE: clip
