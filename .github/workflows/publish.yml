@@ -1,0 +1,34 @@
+name: Release containers
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+  packages: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start release candidate
+        run: docker compose up -d --build --wait --wait-timeout 300
+      - name: Verify health and frontend
+        run: |
+          curl --fail --retry 4 http://127.0.0.1:8080/api/health | python -c 'import json,sys; assert json.load(sys.stdin)["database"]=="postgresql"'
+          curl --fail http://127.0.0.1:8080/demo/comparison.json | python -c 'import json,sys; assert json.load(sys.stdin)["id"]=="demo"'
+          curl --fail http://127.0.0.1:8080/ > /dev/null
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish verified images
+        env:
+          REPO: ${{ github.repository }}
+          VERSION: ${{ github.ref_name }}
+        run: |
+          for app in api web; do
+            image="ghcr.io/${REPO,,}-$app:$VERSION"
+            docker tag "$(docker compose images -q "$app")" "$image"
+            docker push "$image"
+          done
