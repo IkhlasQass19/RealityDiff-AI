@@ -6,19 +6,36 @@ RealityDiff compares two captures of the same environment. It aligns the views, 
 
 The project runs on CPU. The bundled calibration-board example starts without downloading weights or sending images to a model provider. The learned profile runs YOLO11n, Segment Anything ViT-B and OpenCLIP. Optional SmolVLM runs locally, and a configurable service adapter supports a vision-capable Chat Completions endpoint.
 
-## Project preview
+## Demo
 
-The bundled calibration-board demo shows a relocated pink circle, a removed orange triangle and an added blue circle. The green rectangle stays in place.
+### 1. Compare the captures
+
+This example comes from the bundled calibration-board comparison. The later capture is darker, and three objects have changed.
 
 | Before | After |
 | --- | --- |
 | ![Before comparison: a pink circle, green rectangle and orange triangle on a calibration board](frontend/public/demo/before.png) | ![After comparison: the pink circle has moved, the triangle is gone and a blue circle has appeared](frontend/public/demo/after.png) |
 
+### 2. Inspect the findings
+
+| Object | Result | Evidence |
+| --- | --- | --- |
+| Pink circle | Relocated | Matched across both captures; its center moved about 70 pixels (`C01`). |
+| Orange triangle | Removed | Detected in the earlier capture only (`C02`). |
+| Blue circle | Added | Detected in the later capture only (`C03`). |
+| Green rectangle | Unchanged | Its class, position and appearance agree across the captures. |
+
+### 3. View the supporting masks
+
 | Object segmentation | Pixel change mask |
 | --- | --- |
 | ![Colored segmentation masks for the three objects in the after capture](frontend/public/demo/after_overlay.png) | ![Change mask highlighting the circle's old and new positions, the removed triangle and the added circle](frontend/public/demo/change_mask.png) |
 
-The segmentation view isolates detected objects. The change mask highlights changed pixels; object matching and domain rules determine the semantic findings. Explore this example in the workbench using the steps below.
+The segmentation view isolates detected objects. The change mask highlights changed pixels; object matching and domain rules determine the semantic findings.
+
+### 4. Try the demo
+
+Start the workbench using the commands below. The example opens automatically: drag the before/after divider, select findings `C01`–`C03`, and toggle **Masks** or **Pixel difference** to inspect the evidence. Choose **Export report** to save the example as a self-contained HTML report.
 
 ## Run the workbench
 
@@ -141,4 +158,4 @@ CI runs pytest against a disposable pgvector service and builds the UI and conta
 | `frontend/` | React, TypeScript, built dashboard, example data and browser tests |
 | `evaluation/` | Public data, attribution, labelled transformations, scoring code and measured results |
 | `tests/`, `.github/workflows/` | Unit and integration coverage, CI and release workflows |
-| `docs/` | [Architecture](docs/ARCHITECTURE.md), [storage and recovery](docs/STORAGE.md), [models and licenses](docs/MODELS.md), [demonstration video script](docs/DEMO.md) |
+| `docs/` | [Architecture](docs/ARCHITECTURE.md), [storage and recovery](docs/STORAGE.md), [models and licenses](docs/MODELS.md) |
