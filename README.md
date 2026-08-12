@@ -1,22 +1,16 @@
 # RealityDiff AI
 
-**Semantic Visual Change Intelligence Platform**
+RealityDiff compares two captures of the same scene and identifies objects that were added, removed, moved or changed in appearance. It aligns the images, matches objects across frames and attaches boxes, masks and a finding ID to each reported change. A reviewer can follow a claim back to the image region that produced it.
 
-RealityDiff compares two captures of the same environment. It aligns the views, links detected objects across time, and records evidence for additions, removals, relocations and possible modifications. An operator can inspect the boxes and masks, see which domain rule generated an alert, ask about a finding and export a self-contained report.
+The bundled calibration-board demo runs on CPU without model downloads. The optional learned profile combines YOLO11n detections, Segment Anything masks and OpenCLIP embeddings. On eight controlled edits of two COCO photographs, the learned profile scored **0.889 F1** for identifying pairs with a change and **0.308 F1** for identifying the correct object, change type and location. [Benchmark results](evaluation/results/coco.md) · [Architecture](docs/ARCHITECTURE.md) · [Model guide](docs/MODELS.md)
 
-The project runs on CPU. The bundled calibration-board example starts without downloading weights or sending images to a model provider. The learned profile runs YOLO11n, Segment Anything ViT-B and OpenCLIP. Optional SmolVLM runs locally, and a configurable service adapter supports a vision-capable Chat Completions endpoint.
+## A comparison you can inspect
 
-## Demo
-
-### 1. Compare the captures
-
-This example comes from the bundled calibration-board comparison. The later capture is darker, and three objects have changed.
+The bundled calibration board is darker in the later capture. Three objects have changed, and the green rectangle stays in place.
 
 | Before | After |
 | --- | --- |
 | ![Before comparison: a pink circle, green rectangle and orange triangle on a calibration board](frontend/public/demo/before.png) | ![After comparison: the pink circle has moved, the triangle is gone and a blue circle has appeared](frontend/public/demo/after.png) |
-
-### 2. Inspect the findings
 
 | Object | Result | Evidence |
 | --- | --- | --- |
@@ -25,7 +19,7 @@ This example comes from the bundled calibration-board comparison. The later capt
 | Blue circle | Added | Detected in the later capture only (`C03`). |
 | Green rectangle | Unchanged | Its class, position and appearance agree across the captures. |
 
-### 3. View the supporting masks
+### Supporting masks
 
 | Object segmentation | Pixel change mask |
 | --- | --- |
@@ -33,30 +27,32 @@ This example comes from the bundled calibration-board comparison. The later capt
 
 The segmentation view isolates detected objects. The change mask highlights changed pixels; object matching and domain rules determine the semantic findings.
 
-### 4. Try the demo
-
-Start the workbench using the commands below. The example opens automatically: drag the before/after divider, select findings `C01`–`C03`, and toggle **Masks** or **Pixel difference** to inspect the evidence. Choose **Export report** to save the example as a self-contained HTML report.
-
 ## Run the workbench
 
-From the extracted project directory, start the React frontend, FastAPI service and PostgreSQL with pgvector.
+From the project root, start the React frontend, FastAPI service and PostgreSQL database with Docker Compose.
 
 ```bash
 docker compose up --build
 ```
 
-Open **http://localhost:8080**. The initial example contains three computed findings. Drag the divider, select a finding, and toggle **Masks** or **Pixel difference**. To exercise the backend, choose **New comparison** and upload `frontend/public/demo/capture_before.png` and `capture_after.png` from the same directory. Select the general domain, save the comparison and ask “What moved?” Search for “relocated circle” in History. A new comparison can reuse captures already stored for that environment.
+Open the [workbench](http://localhost:8080). Drag the before/after divider, select findings `C01`–`C03` and toggle **Masks** or **Pixel difference**. **Export report** saves a self-contained HTML inspection.
 
-**CPU development without Docker** uses Python 3.12 and SQLite. The downloadable archive includes a built dashboard. From a source checkout, build it once with Node 22 using `cd frontend && npm ci && npm run build`.
+To run the pipeline on the same inputs, choose **New comparison** and upload [the earlier capture](frontend/public/demo/capture_before.png) and [the later capture](frontend/public/demo/capture_after.png). Choose the general domain, save the comparison and ask “What moved?” In **History**, search for “relocated circle” to find the saved result.
+
+### Run locally with SQLite
+
+With Node.js 22.12+ and Python 3.12 installed, run these commands from the project root. The Python server serves the built dashboard and API on one port.
 
 ```bash
+npm --prefix frontend ci
+npm --prefix frontend run build
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-dev.txt
 python -m uvicorn realitydiff.web:app --host 127.0.0.1 --port 8000
 ```
 
-Open **http://localhost:8000**. For frontend hot reload run `npm run dev` in `frontend/` with the API listening on 8000. The API reference is available at `/docs` on the FastAPI port.
+Open the [local workbench](http://localhost:8000) or [API reference](http://localhost:8000/docs). For frontend hot reload, leave the API running and execute `npm --prefix frontend run dev` in a second terminal.
 
 ## Choose the inference profile
 
@@ -155,7 +151,7 @@ CI runs pytest against a disposable pgvector service and builds the UI and conta
 | `realitydiff/vision/`, `engine.py`, `rules.py` | Registration, detection, segmentation, embeddings, matching and relevance |
 | `realitydiff/reasoning.py`, `local_vlm.py`, `search.py` | Evidence planning, grounded Q&A and searchable vectors |
 | `realitydiff/api.py`, `ingest.py`, `storage.py` | HTTP interface, image validation, assets, history and reports |
-| `frontend/` | React, TypeScript, built dashboard, example data and browser tests |
+| `frontend/` | React and TypeScript workbench, example data and browser tests |
 | `evaluation/` | Public data, attribution, labelled transformations, scoring code and measured results |
 | `tests/`, `.github/workflows/` | Unit and integration coverage, CI and release workflows |
 | `docs/` | [Architecture](docs/ARCHITECTURE.md), [storage and recovery](docs/STORAGE.md), [models and licenses](docs/MODELS.md) |
