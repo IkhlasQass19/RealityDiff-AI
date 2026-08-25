@@ -132,8 +132,13 @@ def aggregate(rows):
         result[typ+"_pair"] = prf(counts(predicted,truth,tp))
     for kind in ("detection","events"):
         result[kind] = prf({k:sum(r[kind][k] for r in scored) for k in ("tp","fp","fn")})
-    for kind in ("segmentation","matching","grounding"):
-        result[kind] = {k:sum(r[kind][k] for r in scored) for k in rows[0][kind]} if rows else {}
+    fields = {
+        "segmentation": ("iou_sum", "matched", "truth"),
+        "matching": ("correct", "truth", "proposed"),
+        "grounding": ("supported", "visually_correct", "assertions", "evidence_records", "cited_records"),
+    }
+    for kind, keys in fields.items():
+        result[kind] = {key: sum(row[kind][key] for row in scored) for key in keys}
     s = result["segmentation"]
     s.update(matched_iou=ratio(s["iou_sum"],s["matched"]),end_to_end_iou=ratio(s["iou_sum"],s["truth"]))
     m = result["matching"]
