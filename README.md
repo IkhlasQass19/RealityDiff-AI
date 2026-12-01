@@ -6,6 +6,20 @@ RealityDiff compares two captures of the same environment. It aligns the views, 
 
 The project runs on CPU. The bundled calibration-board example starts without downloading weights or sending images to a model provider. The learned profile runs YOLO11n, Segment Anything ViT-B and OpenCLIP. Optional SmolVLM runs locally, and a configurable service adapter supports a vision-capable Chat Completions endpoint.
 
+## Project preview
+
+The bundled calibration-board demo shows a relocated pink circle, a removed orange triangle and an added blue circle. The green rectangle stays in place.
+
+| Before | After |
+| --- | --- |
+| ![Before comparison: a pink circle, green rectangle and orange triangle on a calibration board](frontend/public/demo/before.png) | ![After comparison: the pink circle has moved, the triangle is gone and a blue circle has appeared](frontend/public/demo/after.png) |
+
+| Object segmentation | Pixel change mask |
+| --- | --- |
+| ![Colored segmentation masks for the three objects in the after capture](frontend/public/demo/after_overlay.png) | ![Change mask highlighting the circle's old and new positions, the removed triangle and the added circle](frontend/public/demo/change_mask.png) |
+
+The segmentation view isolates detected objects. The change mask highlights changed pixels; object matching and domain rules determine the semantic findings. Explore this example in the workbench using the steps below.
+
 ## Run the workbench
 
 From the extracted project directory, start the React frontend, FastAPI service and PostgreSQL with pgvector.
@@ -128,7 +142,3 @@ CI runs pytest against a disposable pgvector service and builds the UI and conta
 | `evaluation/` | Public data, attribution, labelled transformations, scoring code and measured results |
 | `tests/`, `.github/workflows/` | Unit and integration coverage, CI and release workflows |
 | `docs/` | [Architecture](docs/ARCHITECTURE.md), [storage and recovery](docs/STORAGE.md), [models and licenses](docs/MODELS.md), [demonstration video script](docs/DEMO.md) |
-
-## Technical interview questions
-
-[50 technical interview questions](docs/TECH_LEAD_INTERVIEW_QUESTIONS.md) for a tech lead reviewing the architecture, computer vision pipeline, grounded reasoning, storage, testing, and production readiness.
