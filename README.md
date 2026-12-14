@@ -1,7 +1,5 @@
 # RealityDiff AI
 
-[2027 roadmap](ROADMAP.md)
-
 RealityDiff compares two captures of the same scene and identifies objects that were added, removed, moved or changed in appearance. It aligns the images, matches objects across frames and attaches boxes, masks and a finding ID to each reported change. A reviewer can follow a claim back to the image region that produced it.
 
 The bundled calibration-board demo runs on CPU without model downloads. The optional learned profile combines YOLO11n detections, Segment Anything masks and OpenCLIP embeddings. On eight controlled edits of two COCO photographs, the learned profile scored **0.889 F1** for identifying pairs with a change and **0.308 F1** for identifying the correct object, change type and location. [Benchmark results](evaluation/results/coco.md) · [Architecture](docs/ARCHITECTURE.md) · [Model guide](docs/MODELS.md)
